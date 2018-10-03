@@ -1,4 +1,4 @@
-[SoX](http://sox.sourceforge.net/) is a useful command-line program.
+[SoX](http://sox.sourceforge.net/) is a useful command-line program for manipulating audio files.
 
 ## Info Dump
 
