@@ -2,6 +2,7 @@
 
 * [Assessments](https://github.com/PatrickDuncan/cleansio/wiki/Assessments)
   * Lyric Accuracy
+  * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Assessment)
 
 * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
 
