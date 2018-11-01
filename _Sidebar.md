@@ -1,6 +1,7 @@
 [Cleansio](https://github.com/patrickduncan/cleansio/wiki)
 
-* Lyric Accuracy Assessment
+* [Assessments](https://github.com/PatrickDuncan/cleansio/wiki/Assessments)
+  * Lyric Accuracy
 
 * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
 
