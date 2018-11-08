@@ -3,3 +3,9 @@
 Music is a combination of different sounds to exude harmony and emotions. Sounds can be from any source, but lyrics are only related to the voice.
 
 We are currently passing unadulterated music snippets into Google Cloud Speech (GCS) and the accuracy is unsatisfactory. We believe that a major cause is the background instrumentals, GCS is expecting only a voice.
+
+## Research
+
+I will be testing the following songs:
+* [Starboy by The Weeknd](https://genius.com/The-weeknd-starboy-lyrics)
+* [...Baby One More Time by Britney Spears](https://genius.com/Britney-spears-baby-one-more-time-lyrics)
