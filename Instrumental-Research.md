@@ -7,5 +7,13 @@ We are currently passing unadulterated music snippets into Google Cloud Speech (
 ## Research
 
 I will be testing the following songs:
-* [Starboy by The Weeknd](https://genius.com/The-weeknd-starboy-lyrics)
 * [...Baby One More Time by Britney Spears](https://genius.com/Britney-spears-baby-one-more-time-lyrics)
+* [Starboy by The Weeknd](https://genius.com/The-weeknd-starboy-lyrics)
+
+### ...Baby One More Time
+
+* [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)
+
+### Starboy
+
+* [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)
