@@ -30,8 +30,37 @@ I will be testing the following songs:
 
 ### Lose Yourself
 
-* [Original](https://www.youtube.com/watch?v=6Un9HLDCTCs)
-* [Vocals](https://www.youtube.com/watch?v=T8a-4WOaBK4)
+**Verse 1 from Genius**
+```
+Yo! His palms are sweaty, knees weak, arms are heavy
+There's vomit on his sweater already: Mom's spaghetti
+He's nervous, but on the surface he looks calm and ready
+To drop bombs, but he keeps on forgetting
+What he wrote down, the whole crowd goes so loud
+He opens his mouth, but the words won't come out
+He's choking, how? Everybody's joking now
+The clock's run out, time's up, over—blaow!
+Snap back to reality, ope there goes gravity, ope
+There goes Rabbit, he choked, he's so mad but he won't
+Give up that easy, no, he won't have it, he knows
+His whole back's to these ropes, it don't matter, he's dope
+He knows that but he's broke, he's so stagnant, he knows
+When he goes back to this mobile home, that's when it's
+Back to the lab again yo, this whole rhapsody
+Better go capture this moment and hope it don't pass him
+```
+
+**Verse 1 from [Original](https://www.youtube.com/watch?v=6Un9HLDCTCs) using Cleansio v0.5.0**
+```
+
+```
+
+**Verse 1 from [Vocals](https://www.youtube.com/watch?v=T8a-4WOaBK4) using Cleansio v0.5.0**
+```
+01/10: yo his palms are sweaty knees weak arms are heavy there's vomit
+02/10: already he's nervous
+07/10: daddy's home
+```
 
 ### Starboy
 
@@ -47,11 +76,11 @@ Switch up my style, I take any lane
 I switch up my cup, I kill any pain
 ```
 
-**Pre-chorus from [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0)**
+**Pre-chorus from [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0) using Cleansio v0.5.0**
 ```
 01/05: does the ones we need to send it to you
 ```
-**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)**
+**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ) using Cleansio v0.5.0**
 ```
 01/05: who wins in a descendants
 02/05: skinny pig
