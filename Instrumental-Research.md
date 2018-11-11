@@ -8,12 +8,18 @@ We are currently passing unadulterated music snippets into Google Cloud Speech (
 
 I will be testing the following songs:
 * [...Baby One More Time by Britney Spears](https://genius.com/Britney-spears-baby-one-more-time-lyrics)
+* [Diamonds by Rihanna](https://genius.com/Rihanna-diamonds-lyrics)
 * [Starboy by The Weeknd](https://genius.com/The-weeknd-starboy-lyrics)
 
 ### ...Baby One More Time
 
 * [Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM)
 * [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)
+
+### Diamonds
+
+* [Original](https://www.youtube.com/watch?v=nUD26iTq2p8)
+* [Vocals](https://www.youtube.com/watch?v=Uxc6tzXis8Y)
 
 ### Starboy
 
