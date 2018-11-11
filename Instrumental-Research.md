@@ -49,7 +49,12 @@ I switch up my cup, I kill any pain
 
 **Pre-chorus from [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0)**
 ```
+01/05: does the ones we need to send it to you
 ```
 **Pre-chorus from [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)**
 ```
+01/05: who wins in a descendants
+02/05: skinny pig
+03/05: you talkin money
+04/05: Connecticut
 ```
