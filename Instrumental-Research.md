@@ -12,8 +12,10 @@ I will be testing the following songs:
 
 ### ...Baby One More Time
 
+* [Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM)
 * [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)
 
 ### Starboy
 
+* [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0)
 * [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)
