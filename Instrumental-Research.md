@@ -9,8 +9,8 @@ We are currently passing unadulterated music snippets into Google Cloud Speech (
 I will be testing the following songs:
 * [...Baby One More Time by Britney Spears](https://genius.com/Britney-spears-baby-one-more-time-lyrics)
 * [Billie Jean by Michael Jackson](https://genius.com/Michael-jackson-billie-jean-lyrics)
-* [Diamonds by Rihanna](https://genius.com/Rihanna-diamonds-lyrics)
 * [Lose Yourself by Eminem](https://genius.com/Eminem-lose-yourself-lyrics)
+* [Royals by Lorde](https://genius.com/Lorde-royals-lyrics)
 * [Starboy by The Weeknd](https://genius.com/The-weeknd-starboy-lyrics)
 
 ### ...Baby One More Time
@@ -22,11 +22,6 @@ I will be testing the following songs:
 
 * [Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y)
 * [Vocalas](https://www.youtube.com/watch?v=jlqFwVKexQk)
-
-### Diamonds
-
-* [Original](https://www.youtube.com/watch?v=nUD26iTq2p8)
-* [Vocals](https://www.youtube.com/watch?v=Uxc6tzXis8Y)
 
 ### Lose Yourself
 
@@ -60,6 +55,37 @@ Better go capture this moment and hope it don't pass him
 01/10: yo his palms are sweaty knees weak arms are heavy there's vomit
 02/10: already he's nervous
 07/10: daddy's home
+```
+
+### Royals
+
+**Pre-chorus from Genius**
+```
+But every song's like gold teeth, Grey Goose, trippin' in the bathroom
+Bloodstains, ball gowns, trashin' the hotel room
+We don't care; we're driving Cadillacs in our dreams
+But everybody's like Cristal, Maybach, diamonds on your timepiece
+Jet planes, islands, tigers on a gold leash
+We don't care; we aren't caught up in your love affair
+```
+
+**Pre-chorus from [Original](https://www.youtube.com/watch?v=nlcIKh6sBtc) using Cleansio v0.5.0**
+```
+01/06: but every song's like gold teeth Grey Goose
+02/06: ball gown
+03/06: we're driving Cadillacs in our dreams
+04/06: everybody's like Cristal Maybach diamonds on your timepiece
+06/06: we aren't caught up in your love affair
+```
+
+**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=c_FLRHOyTaU) using Cleansio v0.5.0**
+```
+01/06: but every song's like gold teeth Grey Goose Trippin
+02/06: bloodstains ball gowns trashin the hotel
+03/06: driving Cadillacs in our dreams
+04/06: bodies like Cristal Maybach diamonds on your timepiece jet
+05/06: Island Style
+06/06: we aren't caught up in your love affair
 ```
 
 ### Starboy
