@@ -10,6 +10,7 @@ I will be testing the following songs:
 * [...Baby One More Time by Britney Spears](https://genius.com/Britney-spears-baby-one-more-time-lyrics)
 * [Billie Jean by Michael Jackson](https://genius.com/Michael-jackson-billie-jean-lyrics)
 * [Diamonds by Rihanna](https://genius.com/Rihanna-diamonds-lyrics)
+* [Lose Yourself by Eminem](https://genius.com/Eminem-lose-yourself-lyrics)
 * [Starboy by The Weeknd](https://genius.com/The-weeknd-starboy-lyrics)
 
 ### ...Baby One More Time
@@ -26,6 +27,11 @@ I will be testing the following songs:
 
 * [Original](https://www.youtube.com/watch?v=nUD26iTq2p8)
 * [Vocals](https://www.youtube.com/watch?v=Uxc6tzXis8Y)
+
+### Lose Yourself
+
+* [Original](https://www.youtube.com/watch?v=6Un9HLDCTCs)
+* [Vocals](https://www.youtube.com/watch?v=T8a-4WOaBK4)
 
 ### Starboy
 
