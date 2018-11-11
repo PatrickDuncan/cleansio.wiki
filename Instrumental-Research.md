@@ -35,5 +35,21 @@ I will be testing the following songs:
 
 ### Starboy
 
-* [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0)
-* [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)
+**Pre-chorus from Genius**
+```
+House so empty, need a centerpiece
+20 racks a table cut from ebony
+Cut that ivory into skinny pieces
+Then she clean it with her face man I love my baby
+You talking money, need a hearing aid
+You talking bout me, I don’t see the shade
+Switch up my style, I take any lane
+I switch up my cup, I kill any pain
+```
+
+**Pre-chorus from [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0)**
+```
+```
+**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)**
+```
+```
