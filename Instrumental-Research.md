@@ -158,3 +158,7 @@ I switch up my cup, I kill any pain
 03/05: you talkin money
 04/05: Connecticut
 ```
+
+## Conclusion
+
+Based on my findings above removing the instrumentals always improves the accuracy from Google Cloud Speech. However, the accuracy is still not high enough to confidently censor out all explicit words from a song. We will have to use this and other methods to improve the accuracy.
