@@ -24,11 +24,11 @@ Give me a sign
 Hit me baby one more time
 ```
 
-**[Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM)**
+**Chorus from [Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM) using Cleansio v0.5.0**
 ```
 ```
 
-**[Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)**
+**Chorus from [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g) using Cleansio v0.5.0**
 ```
 01/06: my loneliness is killing me
 04/06: give me some
