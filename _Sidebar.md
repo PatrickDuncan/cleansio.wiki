@@ -1,8 +1,9 @@
 [Cleansio](https://github.com/patrickduncan/cleansio/wiki)
 
 * [Research](https://github.com/PatrickDuncan/cleansio/wiki/Assessments)
-  * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Research)
+  * [Dynamics](https://github.com/PatrickDuncan/cleansio/wiki/Dynamics-Research)
   * [Instrumental](https://github.com/PatrickDuncan/cleansio/wiki/Instrumental-Research)
+  * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Research)
 
 * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
 
