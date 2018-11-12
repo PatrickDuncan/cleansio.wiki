@@ -11,7 +11,7 @@ Several genre lists on ENAO were used, these include:
 * The Sound of Rock
 * The Sound of Country
 
-The music used in this research are taken from these lists . The following songs will be tested:
+The songs used in this research are taken from these lists above. The following songs will be tested:
 
 ### Rap
 Songs used:
