@@ -30,9 +30,9 @@ Hit me baby one more time
 
 **Chorus from [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g) using Cleansio v0.5.0**
 ```
-01/06: my loneliness is killing me
-04/06: give me some
-05/06: baby baby
+01/05: my loneliness is killing me
+02/05: I must confess I still believe
+03/05: the man that wants to buy you lose my mind
 ```
 
 ### Billie Jean
@@ -52,20 +52,19 @@ Who will dance on the floor in the round
 
 **[Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y) using Cleansio v0.5.0**
 ```
-08/10: Phantoms ice cream
+07/08: dancers ice cream
 ```
 
 **[Vocals](https://www.youtube.com/watch?v=jlqFwVKexQk) using Cleansio v0.5.0**
 ```
-01/10: she was more like a beauty queen from a movie scene
-02/10: she don't matter what do you mean no
-03/10: little one
-04/10: is around
-05/10: I have no one who dance
-06/10: is it round
-07/10: show me the names of Billie Jean
-08/10: sing
-09/10: what the hell
+01/08: she was more like a beauty queen from a movie scene
+02/08: it don't matter what do you mean
+03/08: who would dance on the floor in the round
+04/08: then I have no one
+05/08: is it round
+06/08: show me her name was Billie Jean supposed to sing
+07/08: heavy hitter with Icing Dreams
+08/08: who dance
 ```
 
 ### Lose Yourself
@@ -116,21 +115,19 @@ We don't care; we aren't caught up in your love affair
 
 **Pre-chorus from [Original](https://www.youtube.com/watch?v=nlcIKh6sBtc) using Cleansio v0.5.0**
 ```
-01/06: but every song's like gold teeth Grey Goose
-02/06: ball gown
-03/06: we're driving Cadillacs in our dreams
-04/06: everybody's like Cristal Maybach diamonds on your timepiece
-06/06: we aren't caught up in your love affair
+01/05: but every song's like gold teeth Grey Goose
+02/05: ball gown
+03/05: what everybody's like Cristal Maybach
+05/05: we aren't caught up in your love affair
 ```
 
 **Pre-chorus from [Vocals](https://www.youtube.com/watch?v=c_FLRHOyTaU) using Cleansio v0.5.0**
 ```
-01/06: but every song's like gold teeth Grey Goose Trippin
-02/06: bloodstains ball gowns trashin the hotel
-03/06: driving Cadillacs in our dreams
-04/06: bodies like Cristal Maybach diamonds on your timepiece jet
-05/06: Island Style
-06/06: we aren't caught up in your love affair
+01/05: but every song's like gold teeth Grey Goose trippin in the bathroom bloodstains
+02/05: ball gowns trashin the hotel screwdriver
+03/05: play everybody's like Cristal Maybach diamonds on your
+04/05: one piece jet planes Islands tigers on a gold leash we don't care
+05/05: we aren't caught up in your love affair
 ```
 
 ### Starboy
