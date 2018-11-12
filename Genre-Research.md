@@ -13,34 +13,80 @@ Several genre lists on ENAO were used, these include:
 
 The songs used in this research are taken from these lists above. The following songs will be tested:
 
-### Rap
+## Rap
 Songs used:
 * Sicko Mode - Travis Scott 
 * HUMBLE - Kendrick Lamar 
 * Walk It Talk It - Migos, Drake 
 
-### R&B
+## R&B
 Songs used:
 * Slow Down - Bobby Valentino
 * Sure Thing - Miguel
 * Bed - J. Holiday
 
-### Pop
+## Pop
 Songs used:
 * Let you love me - Rita Ora
 * Cake By the Ocean - DNCE
 * Sorry - Justin Bieber
 
-### Rock 
+## Rock 
 Songs used:
 * More than a feeling - Boston
 * Buddy Holly - Weezer
 * Barracuda - Heart
 
-### Country
+## Country
 Songs used:
 * Like A Back Road - Sam Hunt
 * Ho Hey - The Lumineers
 * Hank Williams - Lovesick Blues
+
+## Song tests:
+### Sicko Mode - Travis Scott
+**Lyrics from Genius:**
+
+### Humble - Kendrick Lamar
+**Lyrics from Genius:**
+
+### Walk It Talk It - Migos, Drake
+**Lyrics from Genius:**
+
+***
+
+### Slow Down - Bobby Valentino
+**Lyrics from Genius:**
+
+### Sure Thing - Miguel
+**Lyrics from Genius:**
+
+### Bed - J. Holiday
+**Lyrics from Genius:**
+
+***
+
+### Let you love me - Rita Ora
+**Lyrics from Genius:**
+
+### Cake By the Ocean - DNCE
+**Lyrics from Genius:**
+
+### Sorry - Justin Bieber
+**Lyrics from Genius:**
+
+***
+
+### More than a feeling - Boston
+**Lyrics from Genius:**
+
+### Buddy Holly - Weezer
+**Lyrics from Genius:**
+
+### Barracuda - Heart
+**Lyrics from Genius:**
+
+
+
 
 # Conclusion
