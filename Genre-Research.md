@@ -47,44 +47,68 @@ Songs used:
 ### Sicko Mode - Travis Scott
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Humble - Kendrick Lamar
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Walk It Talk It - Migos, Drake
 **Lyrics from Genius:**
+
+**Lyrics using Cleansio v0.5.0:**
 
 ***
 
 ### Slow Down - Bobby Valentino
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Sure Thing - Miguel
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Bed - J. Holiday
 **Lyrics from Genius:**
+
+**Lyrics using Cleansio v0.5.0:**
 
 ***
 
 ### Let you love me - Rita Ora
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Cake By the Ocean - DNCE
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Sorry - Justin Bieber
 **Lyrics from Genius:**
+
+**Lyrics using Cleansio v0.5.0:**
 
 ***
 
 ### More than a feeling - Boston
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Buddy Holly - Weezer
 **Lyrics from Genius:**
 
+**Lyrics using Cleansio v0.5.0:**
+
 ### Barracuda - Heart
 **Lyrics from Genius:**
+
+**Lyrics using Cleansio v0.5.0:**
 
 
 
