@@ -1,7 +1,3 @@
-### List of assessments which we have done:
-1. Vocal pitch
-2. Instrumentals
-
 ### Research Environment
 | Technology | Purpose |
 | --- | --- |
