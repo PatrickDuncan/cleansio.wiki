@@ -20,8 +20,36 @@ I will be testing the following songs:
 
 ### Billie Jean
 
-* [Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y)
-* [Vocalas](https://www.youtube.com/watch?v=jlqFwVKexQk)
+**Verse 1 from Genius**
+```
+She was more like a beauty queen from a movie scene
+I said, "Don't mind, but what do you mean, I am the one
+Who will dance on the floor in the round?"
+She said I am the one who will dance on the floor in the round
+
+She told me her name was Billie Jean
+As she caused a scene
+Then every head turned with eyes that dreamed of being the one
+Who will dance on the floor in the round
+```
+
+**[Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y)**
+```
+08/10: Phantoms ice cream
+```
+
+**[Vocals](https://www.youtube.com/watch?v=jlqFwVKexQk)**
+```
+01/10: she was more like a beauty queen from a movie scene
+02/10: she don't matter what do you mean no
+03/10: little one
+04/10: is around
+05/10: I have no one who dance
+06/10: is it round
+07/10: show me the names of Billie Jean
+08/10: sing
+09/10: what the hell
+```
 
 ### Lose Yourself
 
