@@ -15,8 +15,25 @@ I will be testing the following songs:
 
 ### ...Baby One More Time
 
-* [Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM)
-* [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)
+**Chorus from Genius**
+```
+My loneliness is killing me
+(And I) I must confess I still believe (still believe)
+When I'm not with you, I lose my mind
+Give me a sign
+Hit me baby one more time
+```
+
+**[Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM)**
+```
+```
+
+**[Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)**
+```
+01/06: my loneliness is killing me
+04/06: give me some
+05/06: baby baby
+```
 
 ### Billie Jean
 
@@ -33,12 +50,12 @@ Then every head turned with eyes that dreamed of being the one
 Who will dance on the floor in the round
 ```
 
-**[Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y)**
+**[Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y) using Cleansio v0.5.0**
 ```
 08/10: Phantoms ice cream
 ```
 
-**[Vocals](https://www.youtube.com/watch?v=jlqFwVKexQk)**
+**[Vocals](https://www.youtube.com/watch?v=jlqFwVKexQk) using Cleansio v0.5.0**
 ```
 01/10: she was more like a beauty queen from a movie scene
 02/10: she don't matter what do you mean no
