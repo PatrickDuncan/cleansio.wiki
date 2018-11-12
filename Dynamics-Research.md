@@ -3,7 +3,10 @@ Dynamics is the volume level of music. This is a simple research topic that will
 
 ## Research
 
-### [Royals by Lorde](https://genius.com/Lorde-royals-lyrics)
+### Royals by Lorde
+
+* [Genius](https://genius.com/Lorde-royals-lyrics)
+* [Audio](https://www.youtube.com/watch?v=nlcIKh6sBtc)
 
 **Default Volume**
 ```
