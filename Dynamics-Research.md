@@ -5,6 +5,8 @@ Dynamics is the volume level of music. This is a simple research topic that will
 
 ### Royals by Lorde (Pre-chorus)
 
+Increasing by more than 9.513 dB will result in clipping.
+
 * [Audio](https://www.youtube.com/watch?v=nlcIKh6sBtc)
 
 **Lyrics from [Genius](https://genius.com/Lorde-royals-lyrics)**
@@ -25,7 +27,7 @@ We don't care; we aren't caught up in your love affair
 05/05: we aren't caught up in your love affair
 ```
 
-**8dB Louder ⬆️**
+**8 dB Louder ⬆️**
 ```
 01/05: but every song's like gold teeth Grey Goose trippin in the bathroom
 02/05: ball gowns trashin the hotel
@@ -33,7 +35,7 @@ We don't care; we aren't caught up in your love affair
 05/05: we aren't caught up in your love affair
 ```
 
-**16dB Louder ⬆️⬆️**
+**16 dB Louder ⬆️⬆️**
 ```
 01/05: but every song's like gold teeth Grey Goose Trippin
 03/05: Cadillacs in our dreams
@@ -41,13 +43,13 @@ We don't care; we aren't caught up in your love affair
 05/05: we aren't caught up in your love affair
 ```
 
-**8dB Quieter ⬇️**
+**8 dB Quieter ⬇️**
 ```
 03/05: everybody's like Cristal Maybach
 05/05: we aren't caught up in your love affair
 ```
 
-**16dB Quieter ⬇️⬇️**
+**16 dB Quieter ⬇️⬇️**
 ```
 05/05: we aren't caught up in your love affair
 ```
