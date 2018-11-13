@@ -24,11 +24,11 @@ Give me a sign
 Hit me baby one more time
 ```
 
-**Chorus from [Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM) using Cleansio v0.5.0**
+**Chorus from [Original](https://www.youtube.com/watch?v=OBq3Cjpt2YM)**
 ```
 ```
 
-**Chorus from [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g) using Cleansio v0.5.0**
+**Chorus from [Vocals](https://www.youtube.com/watch?v=82lbiwj0s2g)**
 ```
 01/05: my loneliness is killing me
 02/05: I must confess I still believe
@@ -50,12 +50,12 @@ Then every head turned with eyes that dreamed of being the one
 Who will dance on the floor in the round
 ```
 
-**[Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y) using Cleansio v0.5.0**
+**[Original](https://www.youtube.com/watch?v=Zi_XLOBDo_Y)**
 ```
 07/08: dancers ice cream
 ```
 
-**[Vocals](https://www.youtube.com/watch?v=jlqFwVKexQk) using Cleansio v0.5.0**
+**[Vocals](https://www.youtube.com/watch?v=jlqFwVKexQk)**
 ```
 01/08: she was more like a beauty queen from a movie scene
 02/08: it don't matter what do you mean
@@ -89,12 +89,12 @@ Back to the lab again yo, this whole rhapsody
 Better go capture this moment and hope it don't pass him
 ```
 
-**Verse 1 from [Original](https://www.youtube.com/watch?v=6Un9HLDCTCs) using Cleansio v0.5.0**
+**Verse 1 from [Original](https://www.youtube.com/watch?v=6Un9HLDCTCs)**
 ```
 
 ```
 
-**Verse 1 from [Vocals](https://www.youtube.com/watch?v=T8a-4WOaBK4) using Cleansio v0.5.0**
+**Verse 1 from [Vocals](https://www.youtube.com/watch?v=T8a-4WOaBK4)**
 ```
 01/10: yo his palms are sweaty knees weak arms are heavy there's vomit
 02/10: already he's nervous
@@ -113,7 +113,7 @@ Jet planes, islands, tigers on a gold leash
 We don't care; we aren't caught up in your love affair
 ```
 
-**Pre-chorus from [Original](https://www.youtube.com/watch?v=nlcIKh6sBtc) using Cleansio v0.5.0**
+**Pre-chorus from [Original](https://www.youtube.com/watch?v=nlcIKh6sBtc)**
 ```
 01/05: but every song's like gold teeth Grey Goose
 02/05: ball gown
@@ -121,7 +121,7 @@ We don't care; we aren't caught up in your love affair
 05/05: we aren't caught up in your love affair
 ```
 
-**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=c_FLRHOyTaU) using Cleansio v0.5.0**
+**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=c_FLRHOyTaU)**
 ```
 01/05: but every song's like gold teeth Grey Goose trippin in the bathroom bloodstains
 02/05: ball gowns trashin the hotel screwdriver
@@ -144,11 +144,11 @@ Switch up my style, I take any lane
 I switch up my cup, I kill any pain
 ```
 
-**Pre-chorus from [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0) using Cleansio v0.5.0**
+**Pre-chorus from [Original](https://www.youtube.com/watch?v=dMMUH_ZpbB0)**
 ```
 01/05: does the ones we need to send it to you
 ```
-**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ) using Cleansio v0.5.0**
+**Pre-chorus from [Vocals](https://www.youtube.com/watch?v=9bRJcGj6bNQ)**
 ```
 01/05: who wins in a descendants
 02/05: skinny pig
