@@ -47,6 +47,22 @@ Songs used:
 ### Sicko Mode - Travis Scott
 **Lyrics from Genius:**
 
+> Astro, yeah<br/>
+> Sun is down, freezin' cold<br/>
+> That's how we already know, winter's here<br/>
+> My dawg would probably do it for a Louis belt<br/>
+> That's just all he know, he don't know nothin' else<br/>
+> I tried to show 'em, yeah<br/>
+> I tried to show 'em, yeah, yeah<br/>
+> Yeah, yeah, yeah<br/>
+> Goin' on you with the pick and roll<br/>
+> Young La Flame, he in sicko mode
+
+
+
+
+
+
 **Lyrics using Cleansio v0.5.0:**
 
 ### Humble - Kendrick Lamar
