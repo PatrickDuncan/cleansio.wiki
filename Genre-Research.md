@@ -314,6 +314,21 @@ Songs used:
 
 
 **Lyrics using Cleansio v0.5.0:**
+> 02/40:scratching\
+> 03/40:who create that implicados\
+> 04/40:crib that nipple gotta sweat that\
+> 05/40:stratosphere\
+> 08/40:is there a cigarette\
+> 09/40:Joker\
+> 15/40:that nipple Johnson\
+> 16/40:bridge that never gotta sweat that\
+> 17/40:create that Apple goddess\
+> 21/40:set an alarm for 5 a.m.\
+> 25/40:Fresno Bulldogs\
+> 26/40:American Bulldog swim\
+> 30/40:search\
+> 32/40:nearest medical pharmacy\
+> 36/40:girl crush
 
 ### Bed - J. Holiday
 **Lyrics from Genius:**
