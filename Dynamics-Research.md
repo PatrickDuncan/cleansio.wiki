@@ -3,29 +3,55 @@ Dynamics is the volume level of music. This is a simple research topic that will
 
 ## Research
 
-### Royals by Lorde
+### Royals by Lorde (Pre-chorus)
 
-* [Genius](https://genius.com/Lorde-royals-lyrics)
 * [Audio](https://www.youtube.com/watch?v=nlcIKh6sBtc)
+
+**Lyrics from [Genius](https://genius.com/Lorde-royals-lyrics)**
+```
+But every song's like gold teeth, Grey Goose, trippin' in the bathroom
+Bloodstains, ball gowns, trashin' the hotel room
+We don't care; we're driving Cadillacs in our dreams
+But everybody's like Cristal, Maybach, diamonds on your timepiece
+Jet planes, islands, tigers on a gold leash
+We don't care; we aren't caught up in your love affair
+```
 
 **Default Volume**
 ```
+01/05: but every song's like gold teeth Grey Goose
+02/05: ball gown
+03/05: what everybody's like Cristal Maybach
+05/05: we aren't caught up in your love affair
 ```
 
-**20% Louder ⬆️**
+**8dB Louder ⬆️**
 ```
-```
-
-**40% Louder ⬆️⬆️**
-```
-```
-
-**20% Quieter ⬇️**
-```
+01/05: but every song's like gold teeth Grey Goose trippin in the bathroom
+02/05: ball gowns trashin the hotel
+04/05: Shaun T's jet planes Islands
+05/05: we aren't caught up in your love affair
 ```
 
-**40% Quieter ⬇️⬇️**
+**16dB Louder ⬆️⬆️**
 ```
+01/05: but every song's like gold teeth Grey Goose Trippin
+03/05: Cadillacs in our dreams
+04/05: antique jet planes Islands
+05/05: we aren't caught up in your love affair
+```
+
+**8dB Quieter ⬇️**
+```
+03/05: everybody's like Cristal Maybach
+05/05: we aren't caught up in your love affair
+```
+
+**16dB Quieter ⬇️⬇️**
+```
+05/05: we aren't caught up in your love affair
 ```
 
 ## Conclusion
+
+Surprisingly, the volume greatly affects the accuracy.
