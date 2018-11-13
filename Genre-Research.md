@@ -136,6 +136,36 @@ Songs used:
 
 **Lyrics using Cleansio v0.5.0:**
 
+> 02/37:what can a weakness\
+> 03/37:you got to see this\
+> 04/37:I remember syrup sandwiches and crime allowances for Nestle nickel with some counter\
+> 06/37:play with my boo Bae takes like too late for the analyst I can buy your web page\
+> 07/37:my face doesn't know that pussy good what you said that don't my taste buds I get wet\
+> 08/37:baby won't you let me do the extras pull up on your block and break it down we playing\
+> 09/37:I am to the p.m. p.m. to the a.m. funk\
+> 10/37:if I quit your BM\
+> 11/37:if I quit this season I still be the greatest Funk my last stroke just\
+> 12/37:viral right stroke put Lil Baby in a spiral Sabrina\
+> 13/37:we like to keep it don't know how I know it's levels to it you and I know\
+> 14/37:sit down be humble\
+> 15/37:Beyond Beach sit down\
+> 17/37:sit down\
+> 18/37:Beach sit down\
+> 19/37:food at Jada picking daddy pregnant women\
+> 20/37:my steak I'm the Sim and get the fuck off my dick daddy\
+> 21/37:make up a fucking up your whole life I'm so fun\
+> 22/37:I'm sick and tired of the Photoshop show me something natural like afro\
+> 23/37:show me something natural like ass with some stretch marks still there did you dumb right now\
+> 25/37:I Bluetooth from exit 8 on fabricated\
+> 26/37:aw thank you baby by the H-E-B you never played it\
+> 27/37:is that Grey Poupon de Avion that TED Talk\
+> 28/37:if I kill a Niger it won't be the alcohol\
+> 29/37:sticker after all pitch be humble sit down\
+> 30/37:sit down\
+> 31/37:download\
+> 33/37:elbow Beach sit down
+
+
 ### Walk It Talk It - Migos, Drake
 **Lyrics from Genius:**
 
@@ -161,18 +191,56 @@ Songs used:
 > I like to walk around wit' my chain loose (chain, chain)<br/>
 > She just bought a new ass but got the same boobs (same boobs)<br/>
 > Whippin' up dope, scientist<br/>
-> (Whip it up, whip it up, cook it up, cook it up, skrr, skrr)<br/>
-> That's my sauce, where you find it?<br/>
-> (That's my sauce, look it up, look it up, find it)<br/>
-> Addin' up checks, no minus<br/>
-> (Add it up, add it up, add it up, add it up, yeah)<br/>
-> Get your respect in diamonds (ice, ice, ice, ice, ice, ice)<br/>
-> I bought a Plain Jane Rollie, these niggas bought they fame (woo)<br/>
-> I think my back got scoliosis 'cause I swerve the lane (skrr)<br/>
-> Heard you signed your life for that brand new chain (I heard)<br/>
-> Think it came with stripes but you ain't straight with the gang (gang, gang)<br/>
 
 **Lyrics using Cleansio v0.5.0:**
+
+> 02/56:yeah \
+> 03/56:hello \
+> 04/56:walk it like I talk it like I talk it \
+> 05/56:walk it like I talk it bucket \
+> 06/56:bucket bucket bucket bucket bucket bucket \
+> 07/56:pocket pocket pocket pocket pocket pocket pocket \
+> 08/56:walk it like I talk it like I talk it will get fuck it like that talking\
+> 10/56:I'd like to walk around with my chain loose \
+> 11/56:bought a new ass forgot the same boobs \
+> 12/56:that's my sauce will you find it \ 
+> 13/56:minus \ 
+> 14/56:I bought a plain Jane roll it didn't think about the fame I think my back. \ 
+> 15/56:password Lane heard you signed your life but at brand new \
+> 16/56:I heard 17/56:bucket bucket bucket \
+> 18/56:bucket bucket bucket bucket bucket \
+> 19/56:chuckatuck \
+> 20/56:pocket pocket pocket pocket pocket pocket pocket \
+> 21/56:pocket pocket pocket pocket pocket pocket pocket \
+> 22/56:hey I got to stay in my zone say that we've been \
+> 23/56:0 Yuan y'all first night she going to let me fuck as we grow \ 
+> 24/56:I hit a Gable back to the city she home \ 
+> 25/56:that's so I can be beefing with no whack Niger got no bad bumper you live \ 
+> 26/56:Santa mansion and now you're feeling like the trap on his boo boo \ 
+> 27/56:App Store \ 
+> 28/56:name ringing like a mega tribe phone used to be with \ 
+> 29/56:Christian said so that's on Tommy Campos we live like Sopranos \ 
+> 30/56:pocket pocket pocket \ 
+> 32/56:let's go \ 
+> 33/56:I got pocket pocket pocket pocket pocket pocket pocket pocket \ 
+> 34/56:but that talk walk it like I talk it dude \ 
+> 35/56:biggest bucket \ 
+> 37/56:chicken teriyaki \ 
+> 38/56:all I can talk \ 
+> 39/56:look up and chat with the phone \ 
+> 40/56:temperatures around the globe \ 
+> 41/56:looking for \ 
+> 42/56:bucket bucket bucket bucket bucket \ 
+> 43/56:Tucker's go \ 
+> 44/56:pocket pocket pocket pocket pocket pocket pocket pocket \ 
+> 45/56:pocket pocket pocket pocket pocket pocket \ 
+> 46/56:walk it like I talk it \ 
+> 47/56:you know why don't we know he don't \ 
+> 48/56:capicola stupid \ 
+> 49/56:Let It Go by me about it I got a car \ 
+> 54/56:pocket pocket pocket pocket pocket pocket pocket pocket pocket pocket \ 
+> 55/56:pocket rocket pocket \ 
+> 56/56:walk it like I talk it
 
 ***
 
@@ -201,6 +269,27 @@ Songs used:
 
 
 **Lyrics using Cleansio v0.5.0:**
+
+> 01/52:made me do that\
+> 02/52:Bobby Valentino you know how we do\
+> 03/52:I saw you walking\
+> 04/52:down on Melrose\
+> 06/52:you're sexy miss all I have to do\
+> 08/52:but don't touch\
+> 11/52:YouTube\
+> 12/52:tattoo right above your navel\
+> 13/52:but it appears to be a girl\
+> 14/52:take the walk with me to be impressed by the\
+> 15/52:change it I hate you\
+> 16/52:Nissan.\
+> 17/52:to be Water by this conversation\
+> 18/52:coming all cuz you sure like the same to me baby\
+> 20/52:I just want to see\
+> 25/52:Wisconsin\
+> 27/52:bless me with your beauty\
+> 35/52:Super Choice\
+> 38/52:Superman\
+> 42/52:looks good to me
 
 ### Sure Thing - Miguel
 **Lyrics from Genius:**
@@ -242,26 +331,23 @@ Songs used:
 > Working that nine to five<br/>
 > And staying cute like you do<br/>
 
-> (oh,oh,oh,oh)<br/>
-> I love it(i love it)<br/>
-> You love it(you love it)<br/>
-> Everytime(everytime)we touching(we touchin)<br/>
-> I want it(i want it)<br/>
-> You want it(you want it)<br/>
-> I'll see you(see you) in the morning(morning)<br/>
-
-> Wanna put my fingers through your hair<br/>
-> Wrap me up in your leg<br/>
-> And love you,still your eyes roll back<br/>
-> I'm tryna put you to bed(bed bed)<br/>
-> I'ma put you to bed(bed bed)<br/>
-> Then i'ma rock your body<br/>
-> Turn you over, love is war, i'm your soilder<br/>
-> Touching you,like it's my first time<br/>
-> I'm tryna put you to bed(bed, bed)<br/>
-> I'ma put you to bed(bed, bedc<br/>
-
 **Lyrics using Cleansio v0.5.0:**
+> 02/54:LOL\
+> 05/54:his secret things\
+> 06/54:perfume\
+> 12/54:Pizza Hut\
+> 13/54:do you want to still see you\
+> 16/54:I told you the picture\
+> 19/54:I'mma put you in a picture\
+> 20/54:well you see\
+> 22/54:Sprint Cup Bristol\
+> 24/54:play give it to me not consider to me\
+> 28/54:Pizza Hut to me\
+> 32/54:I'mma put you in a picture\
+> 35/54:I'm a put you in a picture\
+> 44/54:show me pictures of\
+> 45/54:pictures of\
+> 46/54:Giselle Giselle
 
 ***
 
@@ -321,6 +407,7 @@ Songs used:
 **Lyrics using Cleansio v0.5.0:**
 
 
-
+#Observations
+Music that ad-libs proved the most problematic. This was especially noticeable in the rap genre where multiple sounds are made in the background of the 
 
 # Conclusion
