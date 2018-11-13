@@ -54,7 +54,7 @@ We don't care; we aren't caught up in your love affair
 
 ## Conclusion
 
-Surprisingly, the volume greatly affects the accuracy.
+Surprisingly, the volume greatly affects the accuracy. Increasing the volume improved the accuracy up until the sound started clipping. Lowering the volume decreased the accuracy.
 
 ## Next Steps
 
