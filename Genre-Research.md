@@ -11,39 +11,39 @@ Several genre lists on ENAO were used, these include:
 * The Sound of Rock
 * The Sound of Country
 
-The songs used in this research are taken from these lists above. The following songs will be tested:
+The songs used in this research are taken from these lists above. The following songs will be tested during the experiment:
 
-## Rap
+### Rap
 Songs used:
 * Sicko Mode - Travis Scott 
 * HUMBLE - Kendrick Lamar 
 * Walk It Talk It - Migos, Drake 
 
-## R&B
+### R&B
 Songs used:
 * Slow Down - Bobby Valentino
 * Sure Thing - Miguel
 * Bed - J. Holiday
 
-## Pop
+### Pop
 Songs used:
 * Let you love me - Rita Ora
 * Cake By the Ocean - DNCE
 * Sorry - Justin Bieber
 
-## Rock 
+### Rock 
 Songs used:
 * More than a feeling - Boston
 * Buddy Holly - Weezer
 * Barracuda - Heart
 
-## Country
+### Country
 Songs used:
 * Like A Back Road - Sam Hunt
 * Ho Hey - The Lumineers
 * Hank Williams - Lovesick Blues
 
-## Song tests:
+# Experiments:
 ### Sicko Mode - Travis Scott
 **Lyrics from Genius:**
 
