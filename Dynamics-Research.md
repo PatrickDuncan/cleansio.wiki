@@ -54,6 +54,52 @@ We don't care; we aren't caught up in your love affair
 05/05: we aren't caught up in your love affair
 ```
 
+### SICKO MODE by Travis Scott (Verse 3 by Drake)
+
+Increase the loudness at all will result in clipping.
+
+* [Audio](https://www.youtube.com/watch?v=d-JBBNg8YKs)
+
+**Lyrics from [Genius](https://genius.com/Travis-scott-sicko-mode-lyrics)**
+```
+Like a light, ayy
+Slept through the flight, ayy
+Knocked for the night, ayy, 767, man
+This shit got double bedroom, man
+I still got scores to settle, man
+I crept down the block (Down the block)
+Made a right (Yeah, right)
+Cut the lights, (Yeah, what) paid the price (Yeah)
+N****s think it's sweet, (Nah, never) it's on sight (Yeah, what?)
+Nothin' nice, (Yeah) baguettes in my ice (Aw, man)
+Jesus Christ, (Yeah) checks over stripes (Yeah)
+That's what I like, (Yeah) that's what we like (Yeah)
+Lost my respect, you not a threat
+When I shoot my shot, that shit wetty like I'm Sheck (Bitch!)
+See the shots that I took, (Ayy) wet like I'm Book (Ayy)
+Wet like I'm Lizzie
+I be spinnin' Valley, circle blocks 'til I'm dizzy (Yeah, what?)
+Like where is he? (Yeah, what?)
+No one seen him (Yeah, yeah)
+I'm tryna clean 'em (Yeah)
+```
+
+**Default Volume**
+```
+01/13: she's in love with who I am back in highschool I used to bus it to the dance
+02/13: guy hit the feo with doubles in my hands I did have Isaiah 30
+03/13: that was till I land how many out like a light
+04/13: Lego like they slept through the flight. For the night
+05/13: 7 Minutes. Double bedroom and I still got supposed to settle men are crap.
+06/13: shmateo bright lights
+07/13: biggest sticky sweet nothing nice
+08/13: I stupid just ask I sent the checks over stripes
+09/13: I like that's what we like
+10/13: when I shoot my shot that's your wedding like I'm sexy the shots that I took
+11/13: wet wet like a beast
+12/13: Turlock busy
+```
+
 ## Conclusion
 
 Surprisingly, the volume greatly affects the accuracy. Increasing the volume improved the accuracy up until the sound started clipping. Lowering the volume decreased the accuracy.
