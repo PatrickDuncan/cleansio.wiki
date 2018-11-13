@@ -100,6 +100,53 @@ I'm tryna clean 'em (Yeah)
 12/13: Turlock busy
 ```
 
+**8 dB Louder ⬆️**
+```
+01/13: she's in love with who I am back in highschool I used to bus it to the dance
+02/13: guy hit that every year with doubles in my hands I didn't have as a 30
+03/13: when should I learn how they like sunlight take
+04/13: sexy like they slept with a 5-page not for the night
+05/13: 7 Minutes. Double bedroom and upstairs ask for the settlement
+06/13: production 800 bright lights
+07/13: sticky sweet nothing nice
+08/13: I saw Jesus Christ you have to check so much stripes
+09/13: polite polite
+10/13: when I shoot my shot that your wedding like I'm sexy
+11/13: Lego built
+12/13: still on Kizi
+```
+
+**8 dB Quieter ⬆️**
+```
+01/13: she's in love with who I am back in highschool I used to bus it to the dance
+02/13: guy hit the feo with doubles in my hands I did have Isaiah 30
+03/13: how was July land how many out like a light
+04/13: I slept through the flight. For the night
+05/13: 7 Minutes. Double bedroom and I still got scored the settlement of crap.
+06/13: 80 Bright Lights
+07/13: make a sticky sweet nothing nice
+08/13: Jesus Christ checks over stripes
+09/13: I like that's what we like lost my respect
+10/13: when I shoot my shot that should wedding like I'm sexy the shots that I took
+12/13: that's too long busy
+```
+
+**16 dB Quieter ⬆️**
+```
+01/13: she's in love with who I am back in highschool I used to bus it to the dance
+02/13: I hit that every year with doubles in my hands I did have Isaiah 30
+03/13: I was just saying how many out like a light
+04/13: I slept through the flight. For the night
+05/13: 7 Minutes. Double bedroom and I still got some of the settlement.
+06/13: 80 Bright Lights
+07/13: biggest biggest sweet nothing nice
+08/13: Jesus Christ Chex silver stripes
+09/13: that's what we like lost my respect
+10/13: when I shoot my shot that should wedding like on shexy the shots that I took
+11/13: wet wet like a beast
+12/13: busy
+```
+
 ## Conclusion
 
 Surprisingly, the volume greatly affects the accuracy. Increasing the volume improved the accuracy up until the sound started clipping. Lowering the volume decreased the accuracy.
