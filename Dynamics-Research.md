@@ -55,3 +55,9 @@ We don't care; we aren't caught up in your love affair
 ## Conclusion
 
 Surprisingly, the volume greatly affects the accuracy.
+
+## Next Steps
+
+If we plan on modifying the loudness of the file we will first have to figure out if it is loud enough.
+Here are a few links to reference in the future:
+* http://pymedia.org/docs/pymedia.audio.sound.html#Output-getVolume
