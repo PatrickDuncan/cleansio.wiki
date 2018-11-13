@@ -61,3 +61,6 @@ Surprisingly, the volume greatly affects the accuracy.
 If we plan on modifying the loudness of the file we will first have to figure out if it is loud enough.
 Here are a few links to reference in the future:
 * http://pymedia.org/docs/pymedia.audio.sound.html#Output-getVolume
+* https://stackoverflow.com/questions/6170548/using-python-to-measure-audio-loudness
+* https://stackoverflow.com/a/2630569/9335095
+* https://pypi.org/project/pyloudnorm/
