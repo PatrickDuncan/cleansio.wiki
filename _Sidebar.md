@@ -6,8 +6,7 @@
   * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Research)
   * [Genre](https://github.com/PatrickDuncan/cleansio/wiki/Genre-Research)
 
-* [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
-
 * Misc.
+  * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
   * [Libraries used](https://github.com/PatrickDuncan/cleansio/wiki/Libraries-used)
   * [SoX](https://github.com/PatrickDuncan/cleansio/wiki/SoX)
