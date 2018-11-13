@@ -116,7 +116,7 @@ I'm tryna clean 'em (Yeah)
 12/13: still on Kizi
 ```
 
-**8 dB Quieter ⬆️**
+**8 dB Quieter ⬇️**
 ```
 01/13: she's in love with who I am back in highschool I used to bus it to the dance
 02/13: guy hit the feo with doubles in my hands I did have Isaiah 30
@@ -131,7 +131,7 @@ I'm tryna clean 'em (Yeah)
 12/13: that's too long busy
 ```
 
-**16 dB Quieter ⬆️**
+**16 dB Quieter ⬇️⬇️**
 ```
 01/13: she's in love with who I am back in highschool I used to bus it to the dance
 02/13: I hit that every year with doubles in my hands I did have Isaiah 30
