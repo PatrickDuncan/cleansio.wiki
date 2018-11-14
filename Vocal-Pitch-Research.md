@@ -15,3 +15,6 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 * Shifted down 1 semitone
 * Shifted down 2 semitones
 3. Run Cleansio on each variation, producing Cleansio's guess at the lyrics.
+4. Use the similarity script which I created to print the # of differences between the official lyrics and the lyrics as output by Cleansio.
+
+# Results
