@@ -1,1 +1,17 @@
-TODO
+# Purpose
+To determine how vocal pitch affects the recognition of lyrics, without anything else being altered.
+
+# Materials
+* The song "Please Release Me", by Englebert Humperdinck (from my computer)
+* Our Cleansio Python script
+* A Python script which takes 2 files as input and prints the number of differences between the files as output, created by me
+* [Free Online Pitch Shifter](http://onlinetonegenerator.com/pitch-shifter.html)
+
+# Methods
+1. Fetch the correct lyrics of the song.
+2. Use the pitch shifter to shift the pitch of the song. I created 4 varieties:
+* Shifted up 1 semitone
+* Shifted up 2 semitones
+* Shifted down 1 semitone
+* Shifted down 2 semitones
+3. Run Cleansio on each variation, producing Cleansio's guess at the lyrics.
