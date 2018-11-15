@@ -5,6 +5,7 @@
   * [Instrumental](https://github.com/PatrickDuncan/cleansio/wiki/Instrumental-Research)
   * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Research)
   * [Genre](https://github.com/PatrickDuncan/cleansio/wiki/Genre-Research)
+  * [BPM](https://github.com/PatrickDuncan/cleansio/wiki/Beats-Per-Minute-(BPM)-Research)
 
 * Misc.
   * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
