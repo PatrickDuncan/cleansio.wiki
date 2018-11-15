@@ -5,9 +5,11 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 * Our Cleansio Python script
 * A Python script which takes 2 files as input and prints the number of differences between the files as output, created by me
 * [Free Online Pitch Shifter](http://onlinetonegenerator.com/pitch-shifter.html)
+* [Genius Lyrics](https://genius.com/)
 
 ## Songs
 * The song "Please Release Me", by Englebert Humperdinck (from my computer)
+* The song "Ruby Tuesday", by Melanie (from my computer)
 
 # Methods
 1. Fetch the correct lyrics of the song.
@@ -42,3 +44,15 @@ The number of words which differed between the actual lyrics and Cleansio's outp
 
 ### Actual number of words
 120
+
+## Ruby Tuesday - Melanie Safka
+She sings with a high pitch in the original song.
+
+### Running Cleansio on the original song
+117 words difference.
+
+### 1 semitone up
+97
+
+### 2 semitones up
+113
