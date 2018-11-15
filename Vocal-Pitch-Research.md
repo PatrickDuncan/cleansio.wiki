@@ -2,10 +2,12 @@
 To determine how vocal pitch affects the recognition of lyrics, without anything else being altered.
 
 # Materials
-* The song "Please Release Me", by Englebert Humperdinck (from my computer)
 * Our Cleansio Python script
 * A Python script which takes 2 files as input and prints the number of differences between the files as output, created by me
 * [Free Online Pitch Shifter](http://onlinetonegenerator.com/pitch-shifter.html)
+
+## Songs
+* The song "Please Release Me", by Englebert Humperdinck (from my computer)
 
 # Methods
 1. Fetch the correct lyrics of the song.
@@ -16,19 +18,26 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 * Shifted down 2 semitones
 3. Run Cleansio on each variation, producing Cleansio's guess at the lyrics.
 4. Use the similarity script which I created to print the # of differences between the official lyrics and the lyrics as output by Cleansio.
+5. Repeat steps 1-4 for each song which will be tested.
 
 # Results
-## Down 2 semitones
+
+## Please Release Me - Englebert Humperdinck
+He sings with a male baritone voice in the original song.
+
+### Original
+
+### Down 2 semitones
 The number of words which differed between the actual lyrics and Cleansio's output was 59 (49.1666666667%).
 
-## Down 1 semitone
+### Down 1 semitone
 The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5%).
 
-## Up 1 semitone
+### Up 1 semitone
 The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5%).
 
-## Up 2 semitones
+### Up 2 semitones
 The number of words which differed between the actual lyrics and Cleansio's output was 60 (50%).
 
-# Actual number of words
+### Actual number of words
 120
