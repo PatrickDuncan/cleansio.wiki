@@ -28,7 +28,7 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 He sings with a male baritone voice in the original song.
 
 ### Original
-64 words difference ().
+64 words difference (53.3333333333% difference).
 
 ### Down 2 semitones
 The number of words which differed between the actual lyrics and Cleansio's output was 59 (49.1666666667% different).
