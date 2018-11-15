@@ -18,3 +18,17 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 4. Use the similarity script which I created to print the # of differences between the official lyrics and the lyrics as output by Cleansio.
 
 # Results
+## Down 2 semitones
+The number of words which differed between the actual lyrics and Cleansio's output was 59 (49.1666666667%).
+
+## Down 1 semitone
+The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5%).
+
+## Up 1 semitone
+The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5%).
+
+## Up 2 semitones
+The number of words which differed between the actual lyrics and Cleansio's output was 60 (50%).
+
+# Actual number of words
+120
