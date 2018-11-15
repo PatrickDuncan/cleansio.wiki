@@ -42,17 +42,20 @@ The number of words which differed between the actual lyrics and Cleansio's outp
 ### Up 2 semitones
 The number of words which differed between the actual lyrics and Cleansio's output was 60 (50%).
 
-### Actual number of words
+### Number of words in the original song
 120
 
 ## Ruby Tuesday - Melanie Safka
 She sings with a high pitch in the original song.
 
 ### Running Cleansio on the original song
-117 words difference.
+117 words difference (63.5869565217%).
 
 ### 1 semitone up
-97
+97 words difference (52.7173913043%).
 
 ### 2 semitones up
-113
+113 (61.4130434783)
+
+### Number of words in the original song
+184
