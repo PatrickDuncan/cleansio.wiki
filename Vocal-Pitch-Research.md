@@ -28,19 +28,19 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 He sings with a male baritone voice in the original song.
 
 ### Original
-64 words difference.
+64 words difference ().
 
 ### Down 2 semitones
-The number of words which differed between the actual lyrics and Cleansio's output was 59 (49.1666666667%).
+The number of words which differed between the actual lyrics and Cleansio's output was 59 (49.1666666667% different).
 
 ### Down 1 semitone
-The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5%).
+The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5% different).
 
 ### Up 1 semitone
-The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5%).
+The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5% different).
 
 ### Up 2 semitones
-The number of words which differed between the actual lyrics and Cleansio's output was 60 (50%).
+The number of words which differed between the actual lyrics and Cleansio's output was 60 (50% different).
 
 ### Number of words in the original song
 120
@@ -49,13 +49,16 @@ The number of words which differed between the actual lyrics and Cleansio's outp
 She sings with a high pitch in the original song.
 
 ### Running Cleansio on the original song
-117 words difference (63.5869565217%).
+117 words difference (63.5869565217% different).
 
 ### 1 semitone up
-97 words difference (52.7173913043%).
+97 words difference (52.7173913043% different).
 
 ### 2 semitones up
-113 (61.4130434783)
+113 (61.4130434783% different)
+
+### 1 semitone down
+107 (58.152173913% different)
 
 ### Number of words in the original song
 184
