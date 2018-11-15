@@ -33,7 +33,7 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 | Ruby Tuesday | Melanie Safka | Female, high-pitched | 87 (47.2826086957%) | 77 (41.847826087%) | 101 (54.8913043478%) | 66 (35.8695652174%) | 80 (43.4782608696%) | 184
 
 # Discussion
-In both trials, shifting the pitch of the entire song up or down by 1 semitone reduced the differences between the correct lyrics and our output. However, the only shift which reduced the difference for both songs was shifting the entire song 1 semitone up. 
+Shifting the song up 1 semitone reduced the number of differences in both cases.
 
 # Future Work
 More tests must be done to determine whether the shifting the entire song 1 semitone up consistently reduces the number of differences, and how shifting the song up or down by more than 2 semitones will affect the number of differences.
