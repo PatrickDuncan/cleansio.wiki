@@ -30,7 +30,8 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 | Song | Artist | Original voice type | # of differences - original song |  # of differences - down 2 semitones |  # of differences - down 1 semitone |  # of differences - up 1 semitone |  # of differences - up 2 semitones | # of words in the original song
 | --- | --- | --- | --- | --- | --- | --- | --- | ---
 | Please Release Me | Englebert Humperdinck | Male baritone | 45 (37.5%) | 45 (37.5%) | 45 (37.5%) | 42 (35%) | 48 (40%) | 120
-| Ruby Tuesday | Melanie Safka | Female, high-pitched | 87 (47.2826086957%) | 77 (41.847826087%) | 101 (54.8913043478%) | 66 (35.8695652174%) | 80 (43.4782608696%) | 184
+| Ruby Tuesday | Melanie Safka | Female, contralto? | 87 (47.2826086957%) | 77 (41.847826087%) | 101 (54.8913043478%) | 66 (35.8695652174%) | 80 (43.4782608696%) | 184
+| Royals | Lorde | Female, soprano? | 72 (19.2%) |  | | | | 375
 
 # Discussion
 Shifting the song up 1 semitone reduced the number of differences in both cases.
