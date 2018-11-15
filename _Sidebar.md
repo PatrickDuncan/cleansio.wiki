@@ -6,6 +6,7 @@
   * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Research)
   * [Genre](https://github.com/PatrickDuncan/cleansio/wiki/Genre-Research)
   * [BPM](https://github.com/PatrickDuncan/cleansio/wiki/Beats-Per-Minute-(BPM)-Research)
+  * [Slice Length](https://github.com/PatrickDuncan/cleansio/wiki/Slice-Length-Research)
 
 * Misc.
   * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
