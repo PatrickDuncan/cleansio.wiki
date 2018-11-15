@@ -18,53 +18,18 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 * Shifted up 2 semitones
 * Shifted down 1 semitone
 * Shifted down 2 semitones
-3. Run Cleansio on each variation, producing Cleansio's guess at the lyrics.
+* And the original song
+3. Run Cleansio on a variation, producing Cleansio's guess at the lyrics.
 4. Use the similarity script which I created to print the # of differences between the official lyrics and the lyrics as output by Cleansio.
-5. Repeat steps 1-4 for each song which will be tested.
+5. Repeat steps 1-4 for each variation of the song.
+6. Repeat step 5 for each song.
 
 # Results
 
-## Please Release Me - Englebert Humperdinck
-He sings with a male baritone voice in the original song.
-
-### Original
-64 words difference (53.3333333333% difference).
-
-### Down 2 semitones
-The number of words which differed between the actual lyrics and Cleansio's output was 59 (49.1666666667% different).
-
-### Down 1 semitone
-The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5% different).
-
-### Up 1 semitone
-The number of words which differed between the actual lyrics and Cleansio's output was 57 (47.5% different).
-
-### Up 2 semitones
-The number of words which differed between the actual lyrics and Cleansio's output was 60 (50% different).
-
-### Number of words in the original song
-120
-
-## Ruby Tuesday - Melanie Safka
-She sings with a high pitch in the original song.
-
-### Running Cleansio on the original song
-117 words difference (63.5869565217% different).
-
-### 2 semitones up
-113 (61.4130434783% different)
-
-### 1 semitone up
-97 words difference (52.7173913043% different)
-
-### 1 semitone down
-107 (58.152173913% different)
-
-### 2 semitones down
-110 differences (59.7826086957% different)
-
-### Number of words in the original song
-184
+| Song | Artist | Original voice type | # of differences - original song |  # of differences - down 2 semitones |  # of differences - down 1 semitone |  # of differences - up 1 semitone |  # of differences - up 2 semitones | # of words in the original song
+----------------------------------------------------------------------------------------------------------------------
+| Please Release Me | Englebert Humperdinck | Male baritone | 64 (53.3333333333%) | 59 (49.1666666667%) | 57 (47.5%) | 57 (47.5%) | 60 (50%) | 120
+| Ruby Tuesday | Melanie Safka | Female, high-pitched | 117 (63.5869565217%) | 110 (59.7826086957%) | 107 (58.152173913%) | 97 (52.7173913043%) | 113 (61.4130434783%) | 184
 
 # Discussion
 In both trials, shifting the pitch of the entire song up or down by 1 semitone reduced the differences between the correct lyrics and our output. However, the only shift which reduced the difference for both songs was shifting the entire song 1 semitone up. 
