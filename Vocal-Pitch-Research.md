@@ -29,8 +29,8 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 
 | Song | Artist | Original voice type | # of differences - original song |  # of differences - down 2 semitones |  # of differences - down 1 semitone |  # of differences - up 1 semitone |  # of differences - up 2 semitones | # of words in the original song
 | --- | --- | --- | --- | --- | --- | --- | --- | ---
-| Please Release Me | Englebert Humperdinck | Male baritone | 45 (37.5%) | 51 (42.5%) | 49 (40.8333333333%) | 49 (40.8333333333%) | 52 (43.3333333333%) | 120
-| Ruby Tuesday | Melanie Safka | Female, high-pitched | 117 (63.5869565217%) | 110 (59.7826086957%) | 107 (58.152173913%) | 97 (52.7173913043%) | 113 (61.4130434783%) | 184
+| Please Release Me | Englebert Humperdinck | Male baritone | 45 (37.5%) | 45 (37.5%) | 45 (37.5%) | 42 (35%) | 48 (40%) | 120
+| Ruby Tuesday | Melanie Safka | Female, high-pitched | 87 (47.2826086957%) | 77 (41.847826087%) | 101 (54.8913043478%) | 66 (35.8695652174%) | 80 (43.4782608696%) | 184
 
 # Discussion
 In both trials, shifting the pitch of the entire song up or down by 1 semitone reduced the differences between the correct lyrics and our output. However, the only shift which reduced the difference for both songs was shifting the entire song 1 semitone up. 
