@@ -33,7 +33,7 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 | Please Release Me | Englebert Humperdinck | Male baritone | 45 (37.5%) | 45 (37.5%) | 45 (37.5%) | 42 (35%) | 48 (40%) | 120
 | Ruby Tuesday | Melanie Safka | Female, contralto? | 87 (47.2826086957%) | 77 (41.847826087%) | 101 (54.8913043478%) | 66 (35.8695652174%) | 80 (43.4782608696%) | 184
 | Royals | Lorde | Female, soprano? | 72 (19.2%) | 78 (20.8%) | 66 (17.6%) | 78 (20.8%) | 85 (22.6666666667%) | 375
-| Starboy | The Weeknd | Male, contralto? | 140 (31.25%) | | | | | 448
+| Starboy | The Weeknd | Male, contralto? | 140 (31.25%) | 172 (38.3928571429%) | | | | 448
 
 # Discussion
 Shifting the song up 1 semitone reduced the number of differences in the first 2 cases, but shifting it down 1 semitone worked better in the case of the mostly-vocal "Royals".
