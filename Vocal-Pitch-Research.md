@@ -51,14 +51,23 @@ She sings with a high pitch in the original song.
 ### Running Cleansio on the original song
 117 words difference (63.5869565217% different).
 
-### 1 semitone up
-97 words difference (52.7173913043% different).
-
 ### 2 semitones up
 113 (61.4130434783% different)
+
+### 1 semitone up
+97 words difference (52.7173913043% different)
 
 ### 1 semitone down
 107 (58.152173913% different)
 
+### 2 semitones down
+110 differences (59.7826086957% different)
+
 ### Number of words in the original song
 184
+
+# Discussion
+In both trials, shifting the pitch of the entire song up or down by 1 semitone reduced the differences between the correct lyrics and our output. However, the only shift which reduced the difference for both songs was shifting the entire song 1 semitone up. 
+
+# Future Work
+More tests must be done to determine whether the shifting the entire song 1 semitone up consistently reduces the number of differences, and how shifting the song up or down by more than 2 semitones will affect the number of differences.
