@@ -34,7 +34,7 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 | Royals | Lorde | Female, soprano? | 72 (19.2%) | 78 (20.8%) | 66 (17.6%) | 78 (20.8%) | 85 (22.6666666667%) | 375
 
 # Discussion
-Shifting the song up 1 semitone reduced the number of differences in both cases.
+Shifting the song up 1 semitone reduced the number of differences in the first 2 cases, but shifting it down 1 semitone worked better in the case of the mostly-vocal "Royals".
 
 # Future Work
 More tests must be done to determine whether the shifting the entire song 1 semitone up consistently reduces the number of differences, and how shifting the song up or down by more than 2 semitones will affect the number of differences.
