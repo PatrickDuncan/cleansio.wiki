@@ -8,8 +8,9 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 * [Genius Lyrics](https://genius.com/)
 
 ## Songs
-* The song "Please Release Me", by Englebert Humperdinck (from my computer)
-* The song "Ruby Tuesday", by Melanie (from my computer)
+* The song "Please Release Me", by Englebert Humperdinck
+* The song "Ruby Tuesday", by Melanie
+* The song "Royals", by Lorde
 
 # Methods
 1. Fetch the correct lyrics of the song.
