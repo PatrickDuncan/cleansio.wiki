@@ -382,112 +382,112 @@ Songs used:
 > Oh, heaven knows I've tried<br/>
 
 **Lyrics using Cleansio v0.5.0:**
-02/39:should I stay with you last night
-03/39:that's just wrong
-04/39:YouTube
-07/39:Spanish
-14/39:every time I guess too
-15/39:stop
-16/39:every time I push
-18/39:understand the whole
-19/39:let you inside
-20/39:Twisted X shoes
-30/39:Square stock
+02/39:should I stay with you last night<br/>
+03/39:that's just wrong<br/>
+04/39:YouTube<br/>
+07/39:Spanish<br/>
+14/39:every time I guess too<br/>
+15/39:stop<br/>
+16/39:every time I push<br/>
+18/39:understand the whole<br/>
+19/39:let you inside<br/>
+20/39:Twisted X shoes<br/>
+30/39:Square stock<br/>
 31/39:Christian Academy shoes
 
 
 ### Cake By the Ocean - DNCE
 **Lyrics from Genius:**
-No, no
-Oh, no
-See you walking 'round like it's a funeral
-Not so serious, girl, why those feet cold? 
-We just getting started, don't you tiptoe 
-Tiptoe, ah
-Waste time with a masterpiece 
-Don't waste time with a masterpiece
-You should be rolling with me
-You should be rolling with me, ah
+No, no<br/>
+Oh, no<br/>
+See you walking 'round like it's a funeral<br/>
+Not so serious, girl, why those feet cold?<br/>
+We just getting started, don't you tiptoe <br/>
+Tiptoe, ah<br/>
+Waste time with a masterpiece<br/>
+Don't waste time with a masterpiece<br/>
+You should be rolling with me<br/>
+You should be rolling with me, ah<br/>
 
 **Lyrics using Cleansio v0.5.0:**
-05/44:till
-06/44:show me the best Speedway Stout the best piece
-08/44:fancy
-19/44:tell me the best beef
-20/44:show me the masterpiece
-21/44:fancy
-22/44:but you're moving so carefully Let's Start Living Dangerously
+05/44:till<br/>
+06/44:show me the best Speedway Stout the best piece<br/>
+08/44:fancy<br/>
+19/44:tell me the best beef<br/>
+20/44:show me the masterpiece<br/>
+21/44:fancy<br/>
+22/44:but you're moving so carefully Let's Start Living Dangerously<br/>
 25/44:how do you say
 
 ### Sorry - Justin Bieber
-**Lyrics from Genius:**
-Ooh, ooh
-Ooh, ooh
-You gotta go and get angry at all of my honesty
-You know I try but I don't do too well with apologies
-I hope I don't run out of time, could someone call a referee?
-'Cause I just need one more shot at forgiveness
-I know you know that I made those mistakes maybe once or twice
-By once or twice I mean maybe a couple of hundred times
-So let me, oh let me redeem, oh redeem, oh myself tonight
-'Cause I just need one more shot at second chances
-Yeah, is it too late now to say sorry?
-'Cause I'm missing more than just your body
-Oh, is it too late now to say sorry?
-Yeah, I know that I let you down
-Is it too late to say I'm sorry now?
-Ooh, ooh
-I'm sorry, yeah
-Ooh, ooh
-Sorry, yeah
-Ooh, ooh
-Sorry
-Yeah, I know that I let you down
-Is it too late to say I'm sorry now?
+**Lyrics from Genius:**<br/>
+Ooh, ooh<br/>
+Ooh, ooh<br/>
+You gotta go and get angry at all of my honesty<br/>
+You know I try but I don't do too well with apologies<br/>
+I hope I don't run out of time, could someone call a referee?<br/>
+'Cause I just need one more shot at forgiveness<br/>
+I know you know that I made those mistakes maybe once or twice<br/>
+By once or twice I mean maybe a couple of hundred times<br/>
+So let me, oh let me redeem, oh redeem, oh myself tonight<br/>
+'Cause I just need one more shot at second chances<br/>
+Yeah, is it too late now to say sorry?<br/>
+'Cause I'm missing more than just your body<br/>
+Oh, is it too late now to say sorry?<br/>
+Yeah, I know that I let you down<br/>
+Is it too late to say I'm sorry now?<br/>
+Ooh, ooh<br/>
+I'm sorry, yeah<br/>
+Ooh, ooh<br/>
+Sorry, yeah<br/>
+Ooh, ooh<br/>
+Sorry<br/>
+Yeah, I know that I let you down<br/>
+Is it too late to say I'm sorry now?<br/>
 Ooh, ooh
 
 **Lyrics using Cleansio v0.5.0:**
-03/42:you got to go and get
-04/42:you know I try but I don't
-05/42:apologies
-07/42:I know you know that
-08/42:Avon spice
-09/42:x and x
-10/42:tonight
-11/42:is it too late now to say sorry
-18/42:yeah I know
-20/42:I'll take every single piece of the blame if you have all these feels
-21/42:you know that there was no man isn't one in this game for two
-22/42:I'll go I'll go and then you go you go
-23/42:Savage
-24/42:is it too late now to say sorry cuz
-25/42:is it more than just your body
-26/42:Trey Songz
-27/42:I'm sorry
+03/42:you got to go and get<br/>
+04/42:you know I try but I don't<br/>
+05/42:apologies<br/>
+07/42:I know you know that<br/>
+08/42:Avon spice<br/>
+09/42:x and x<br/>
+10/42:tonight<br/>
+11/42:is it too late now to say sorry<br/>
+18/42:yeah I know<br/>
+20/42:I'll take every single piece of the blame if you have all these feels<br/>
+21/42:you know that there was no man isn't one in this game for two<br/>
+22/42:I'll go I'll go and then you go you go<br/>
+23/42:Savage<br/>
+24/42:is it too late now to say sorry cuz<br/>
+25/42:is it more than just your body<br/>
+26/42:Trey Songz<br/>
+27/42:I'm sorry<br/>
 28/42:Pitch Perfect
 ***
 
 ### More than a feeling - Boston
-**Lyrics from Genius:**
-> I looked out this morning and the sun was gone
-> Turned on some music to start my day
-> I lost myself in a familiar song
-> I closed my eyes and I slipped away
-> It's more than a feeling (more than a feeling)
-> When I hear that old song they used to play (more than a feeling)
-> And I begin dreaming (more than a feeling)
-> Till I see Marianne walk away
-> I see my Marianne walkin' away
-> So many people have come and gone
-> Their faces fade as the years go by
-> Yet I still recall as I wander on
+**Lyrics from Genius:**<br/>
+> I looked out this morning and the sun was gone<br/>
+> Turned on some music to start my day<br/>
+> I lost myself in a familiar song<br/>
+> I closed my eyes and I slipped away<br/>
+> It's more than a feeling (more than a feeling)<br/>
+> When I hear that old song they used to play (more than a feeling)<br/>
+> And I begin dreaming (more than a feeling)<br/>
+> Till I see Marianne walk away<br/>
+> I see my Marianne walkin' away<br/>
+> So many people have come and gone<br/>
+> Their faces fade as the years go by<br/>
+> Yet I still recall as I wander on<br/>
 > As clear as the sun in the summer sky
 
-**Lyrics using Cleansio v0.5.0:**
+**Lyrics using Cleansio v0.5.0:**<br/>
 Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.
 
 ### Buddy Holly - Weezer
-**Lyrics from Genius:**
+**Lyrics from Genius:**<br/>
 > What's with these homies dissin' my girl? > Why do they gotta front?<br/>
 > What did we ever do to these guys<br/>
 > That made them so violent?<br/>
@@ -497,11 +497,11 @@ Unsuccessful even with different audio files. Barely any lines are recognized. M
 > I don't care what they say about us anyway <br/>
 > I don't care 'bout that
 
-**Lyrics using Cleansio v0.5.0:**
+**Lyrics using Cleansio v0.5.0:**<br/>
 Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.
 
 ### Barracuda - Heart
-**Lyrics from Genius:**
+**Lyrics from Genius:**<br/>
 > So this ain't the end, I saw you again today<br/>
 > Had to turn my heart away<br/>
 > You smiled like the Sun, kisses for everyone<br/>
@@ -519,16 +519,16 @@ Unsuccessful even with different audio files. Barely any lines are recognized. M
 > You gonna burn it out to the wick<br/>
 > Aren't you, Barracuda?
 
-**Lyrics using Cleansio v0.5.0:**
-Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.
-14/53:Morocco
-17/53:WeeWorld
-20/53:sprinkler head
+**Lyrics using Cleansio v0.5.0:**<br/>
+Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.<br/>
+14/53:Morocco<br/>
+17/53:WeeWorld<br/>
+20/53:sprinkler head<br/>
 24/53:barracuda
 
 
 ### Like a Back Road - Sam Hunt
-**Lyrics from Genius:**
+**Lyrics from Genius:**<br/>
 Got a girl from the south side, got braids in her hair<br/>
 First time I seen her walk by, man I 'bout fell off my chair<br/>
 Had to get her number, it took me like six weeks<br/>
@@ -546,7 +546,7 @@ I know every curve like the back of my hand<br/>
 Doin' 15 in a 30, I ain't in no hurry<br/>
 I'mma take it slow just as fast as I can
 
-**Lyrics using Cleansio v0.5.0:**
+**Lyrics using Cleansio v0.5.0:**<br/>
 03/34:got a girl from the South Side got braids in her hair<br/>
 04/34:Alabama Shakes<br/>
 05/34:had to get her number and it's me like 6 weeks<br/>
@@ -569,7 +569,7 @@ I'mma take it slow just as fast as I can
 
 
 ### Hey - The Lumineers
-**Lyrics from Genius:**
+**Lyrics from Genius:**<br/>
 Ho<br/> 
 Hey<br/>
 Ho<br/>
@@ -587,7 +587,7 @@ so show me family<br/>
 I belong with you, you belong with me, you're my sweetheart<br/>
 I belong with you, you belong with me, you're my sweet' (ho)<br/>
 
-**Lyrics using Cleansio v0.5.0:**
+**Lyrics using Cleansio v0.5.0:**<br/>
 04/33:I've been trying to do it right<br/>
 06/33:my bad<br/>
 08/33:so show me family<br/>
@@ -597,7 +597,7 @@ I belong with you, you belong with me, you're my sweet' (ho)<br/>
 25/33:the song<br/>
 
 
-**Lyrics from Genius:**
+**Lyrics from Genius:**<br/>
 Lord I don't know what I'll do<br/>
 All I do is sit and sigh, oh Lord<br/>
 The last long<br/>
@@ -614,7 +614,7 @@ She's got that kind of loving<br/>
 Lord I love to hear her when she, daddy<br/>
 
 
-**Lyrics using Cleansio v0.5.0:**
+**Lyrics using Cleansio v0.5.0:**<br/>
 03/34:my baby said goodbye<br/>
 10/34:I hate this hang it all.<br/>
 11/34:a Bronco<br/>
