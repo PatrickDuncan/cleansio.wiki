@@ -610,6 +610,6 @@ Lord I love to hear her when she, daddy<br/>
 
 
 # Observations
-Music with loud instrumentals proved the most problematic. Espeically in the rock genre.
+Music with loud instrumentals proved the most problematic. Especially in the rock genre.
 
 Music with ad-libs also proved the most problematic. This was especially noticeable in the rap genre where multiple sounds are made in the background of the audio.
