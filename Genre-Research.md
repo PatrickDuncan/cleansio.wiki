@@ -381,48 +381,259 @@ Songs used:
 > I wanna let you inside<br/>
 > Oh, heaven knows I've tried<br/>
 
-> I wish that I could let you love<br/>
-> Wish that I could let you love me<br/>
-> I wish that I could let you love<br/>
-> Wish that I could let you love me<br/>
-> Say what's the matter, what's the matter with me?<br/>
-> What's the matter with me?<br/>
-> Oh, I wish that I could let you love<br/>
-> Wish that I could let you love me now<br/>
-> Oh I wish, oh I wish, oh I wish, oh I wish, I<br/>
-> Oh I wish, oh I wish, oh I wish, oh I wish, I<br/>
-
 **Lyrics using Cleansio v0.5.0:**
+02/39:should I stay with you last night
+03/39:that's just wrong
+04/39:YouTube
+07/39:Spanish
+14/39:every time I guess too
+15/39:stop
+16/39:every time I push
+18/39:understand the whole
+19/39:let you inside
+20/39:Twisted X shoes
+30/39:Square stock
+31/39:Christian Academy shoes
+
 
 ### Cake By the Ocean - DNCE
 **Lyrics from Genius:**
+No, no
+Oh, no
+See you walking 'round like it's a funeral
+Not so serious, girl, why those feet cold? 
+We just getting started, don't you tiptoe 
+Tiptoe, ah
+Waste time with a masterpiece 
+Don't waste time with a masterpiece
+You should be rolling with me
+You should be rolling with me, ah
 
 **Lyrics using Cleansio v0.5.0:**
+05/44:till
+06/44:show me the best Speedway Stout the best piece
+08/44:fancy
+19/44:tell me the best beef
+20/44:show me the masterpiece
+21/44:fancy
+22/44:but you're moving so carefully Let's Start Living Dangerously
+25/44:how do you say
 
 ### Sorry - Justin Bieber
 **Lyrics from Genius:**
+Ooh, ooh
+Ooh, ooh
+You gotta go and get angry at all of my honesty
+You know I try but I don't do too well with apologies
+I hope I don't run out of time, could someone call a referee?
+'Cause I just need one more shot at forgiveness
+I know you know that I made those mistakes maybe once or twice
+By once or twice I mean maybe a couple of hundred times
+So let me, oh let me redeem, oh redeem, oh myself tonight
+'Cause I just need one more shot at second chances
+Yeah, is it too late now to say sorry?
+'Cause I'm missing more than just your body
+Oh, is it too late now to say sorry?
+Yeah, I know that I let you down
+Is it too late to say I'm sorry now?
+Ooh, ooh
+I'm sorry, yeah
+Ooh, ooh
+Sorry, yeah
+Ooh, ooh
+Sorry
+Yeah, I know that I let you down
+Is it too late to say I'm sorry now?
+Ooh, ooh
 
 **Lyrics using Cleansio v0.5.0:**
-
+03/42:you got to go and get
+04/42:you know I try but I don't
+05/42:apologies
+07/42:I know you know that
+08/42:Avon spice
+09/42:x and x
+10/42:tonight
+11/42:is it too late now to say sorry
+18/42:yeah I know
+20/42:I'll take every single piece of the blame if you have all these feels
+21/42:you know that there was no man isn't one in this game for two
+22/42:I'll go I'll go and then you go you go
+23/42:Savage
+24/42:is it too late now to say sorry cuz
+25/42:is it more than just your body
+26/42:Trey Songz
+27/42:I'm sorry
+28/42:Pitch Perfect
 ***
 
 ### More than a feeling - Boston
 **Lyrics from Genius:**
+> I looked out this morning and the sun was gone
+> Turned on some music to start my day
+> I lost myself in a familiar song
+> I closed my eyes and I slipped away
+> It's more than a feeling (more than a feeling)
+> When I hear that old song they used to play (more than a feeling)
+> And I begin dreaming (more than a feeling)
+> Till I see Marianne walk away
+> I see my Marianne walkin' away
+> So many people have come and gone
+> Their faces fade as the years go by
+> Yet I still recall as I wander on
+> As clear as the sun in the summer sky
 
 **Lyrics using Cleansio v0.5.0:**
+Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.
 
 ### Buddy Holly - Weezer
 **Lyrics from Genius:**
+> What's with these homies dissin' my girl? > Why do they gotta front?<br/>
+> What did we ever do to these guys<br/>
+> That made them so violent?<br/>
+> Woo-hoo, but you know I'm yours > Woo-hoo, and I know you're mine > Woo-hoo, and that's for all time<br/>
+> Woo-ee-ooh, I look just like Buddy Holly<br/>
+> Oh-oh, and you're Mary Tyler Moore<br/>
+> I don't care what they say about us anyway <br/>
+> I don't care 'bout that
 
 **Lyrics using Cleansio v0.5.0:**
+Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.
 
 ### Barracuda - Heart
 **Lyrics from Genius:**
+> So this ain't the end, I saw you again today<br/>
+> Had to turn my heart away<br/>
+> You smiled like the Sun, kisses for everyone<br/>
+> And tales, it never fails!<br/>
+> You lying so low in the weeds<br/>
+> Bet you gonna ambush me<br/>
+> You'd have me down, down, down to my knees<br/>
+> Wouldn't you, Barracuda?<br/>
+> Back over time when we were all trying for free<br/>
+> Met up with porpoise and me<br/>
+> No right no wrong you're selling a song, a name<br/>
+> Whisper game<br/>
+> If the real thing don't do the trick<br/>
+> You better make up something quick<br/>
+> You gonna burn it out to the wick<br/>
+> Aren't you, Barracuda?
 
 **Lyrics using Cleansio v0.5.0:**
+Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.
+14/53:Morocco
+17/53:WeeWorld
+20/53:sprinkler head
+24/53:barracuda
 
 
-#Observations
-Music that ad-libs proved the most problematic. This was especially noticeable in the rap genre where multiple sounds are made in the background of the 
+### Like a Back Road - Sam Hunt
+**Lyrics from Genius:**
+Got a girl from the south side, got braids in her hair<br/>
+First time I seen her walk by, man I 'bout fell off my chair<br/>
+Had to get her number, it took me like six weeks<br/>
+Now me and her go way back like Cadillac seats<br/>
+Body like a back road, drivin' with my eyes closed<br/>
+I know every curve like the back of my hand<br/>
+Doin' 15 in a 30, I ain't in no hurry<br/>
+I'mma take it slow just as fast as I can<br/>
+The way she fit in them blue jeans, she don't need no belt<br/>
+But I can turn them inside out, I don't need no help<br/>
+Got hips like honey, so thick and so sweet<br/>
+It ain't no curves like hers on them downtown streets<br/>
+Body like a back road, drivin' with my eyes closed<br/>
+I know every curve like the back of my hand<br/>
+Doin' 15 in a 30, I ain't in no hurry<br/>
+I'mma take it slow just as fast as I can
 
-# Conclusion
+**Lyrics using Cleansio v0.5.0:**
+03/34:got a girl from the South Side got braids in her hair<br/>
+04/34:Alabama Shakes<br/>
+05/34:had to get her number and it's me like 6 weeks<br/>
+06/34:don't ever go away<br/>
+07/34:body like a back road<br/>
+08/34:black bag<br/>
+09/34:15 is<br/>
+10/34:thank you so much. Just as fast as I can<br/>
+11/34:show me<br/>
+13/34:so thick and so sweet<br/>
+15/34:yoga challenge<br/>
+16/34:15 in<br/>
+17/34:I have no hair<br/>
+21/34:Breeze and the birds<br/>
+22/34:Melissa on the highway<br/>
+23/34:that is sad that we get there when we get there<br/>
+24/34:every inch of my body<br/>
+26/34:15<br/>
+29/34:Spelling City<br/>
+
+
+### Hey - The Lumineers
+**Lyrics from Genius:**
+Ho<br/> 
+Hey<br/>
+Ho<br/>
+Hey
+I been trying to do it right<br/>
+(Hey) I been living a lonely life<br/>
+(Ho) I been sleepin' here instead<br/>
+(Hey) I been sleepin' in my bed<br/>
+(Ho) I been sleepin' in my bed (hey ho)<br/>
+so show me family<br/>
+(Hey) all the blood that I will bleed<br/>
+(Ho) I don't know where I belong<br/>
+(Hey) I don't know where I went wrong<br/>
+(Ho) but I can write a song (hey)<br/>
+I belong with you, you belong with me, you're my sweetheart<br/>
+I belong with you, you belong with me, you're my sweet' (ho)<br/>
+
+**Lyrics using Cleansio v0.5.0:**
+04/33:I've been trying to do it right<br/>
+06/33:my bad<br/>
+08/33:so show me family<br/>
+13/33:Yuba College<br/>
+16/33:I don't think you're right for him<br/>
+20/33:the next<br/>
+25/33:the song<br/>
+
+
+**Lyrics from Genius:**
+Lord I don't know what I'll do<br/>
+All I do is sit and sigh, oh Lord<br/>
+The last long<br/>
+I I, Oh Lord the last long<br/>
+I I, Oh Lord the last long<br/>
+I I, Oh Lord the last long<br/>
+And I thought I would cry<br/>
+I I, Oh Lord the last long<br/>
+I I, Oh Lord the last long<br/>
+I I, Oh Lord the last long<br/>
+And I thought I would cry<br/>
+She'll do me, she'll do you<br/>
+She's got that kind of loving<br/>
+Lord I love to hear her when she, daddy<br/>
+
+
+**Lyrics using Cleansio v0.5.0:**
+03/34:my baby said goodbye<br/>
+10/34:I hate this hang it all.<br/>
+11/34:a Bronco<br/>
+14/34:William<br/>
+15/34:a beautiful gown<br/>
+17/34:Joaquin<br/>
+18/34:I tried and I tried to keep her satisfied<br/>
+19/34:bae doona<br/>
+21/34:I gotta pee<br/>
+22/34:goodbye<br/>
+23/34:all I do<br/>
+24/34:At Last by<br/>
+26/34:dude. That time<br/>
+28/34:I hate<br/>
+29/34:I love my heart<br/>
+30/34:I don't know how
+
+
+
+
+# Observations
+Music that ad-libs proved the most problematic. This was especially noticeable in the rap genre where multiple sounds are made in the background of the audio.
