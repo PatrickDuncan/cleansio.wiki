@@ -57,6 +57,18 @@ Songs used:
 > Yeah, yeah, yeah<br/>
 > Goin' on you with the pick and roll<br/>
 > Young La Flame, he in sicko mode<br/>
+> Woo, made this here with all the ice on in the booth
+> At the gate outside, when they pull up, they get me loose
+> Yeah, Jump Out boys, that's Nike boys, hoppin' out coupes
+> This shit way too big when we pull up give me the loot
+> (Gimme the loot!)
+> Was off the Remy, had a Papoose
+> Had to hit my old town to duck the news
+> Two four hour lockdown, we made no moves
+> Now it's 4 AM and I'm back up poppin' with the crew
+> I just landed in, Chase B mix this pop like Jamba Juice
+> Different colored chains, think my jeweler really sellin' fruits
+> And they chokin', man, know the crackers wish it was a noose
 
 
 **Lyrics using Cleansio v0.5.0:**
@@ -494,117 +506,117 @@ Unsuccessful even with different audio files. Barely any lines are recognized. M
 > Aren't you, Barracuda?
 
 **Lyrics using Cleansio v0.5.0:**<br/>
-Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.<br/>
-14/53:Morocco<br/>
-17/53:WeeWorld<br/>
-20/53:sprinkler head<br/>
-24/53:barracuda
+> Unsuccessful even with different audio files. Barely any lines are recognized. More research to be done as to why but one assumption is the noise level of the instruments.<br/>
+> 14/53:Morocco<br/>
+> 17/53:WeeWorld<br/>
+> 20/53:sprinkler head<br/>
+> 24/53:barracuda
 
 
 ### Like a Back Road - Sam Hunt
-**Lyrics from Genius:**<br/>
-Got a girl from the south side, got braids in her hair<br/>
-First time I seen her walk by, man I 'bout fell off my chair<br/>
-Had to get her number, it took me like six weeks<br/>
-Now me and her go way back like Cadillac seats<br/>
-Body like a back road, drivin' with my eyes closed<br/>
-I know every curve like the back of my hand<br/>
-Doin' 15 in a 30, I ain't in no hurry<br/>
-I'mma take it slow just as fast as I can<br/>
-The way she fit in them blue jeans, she don't need no belt<br/>
-But I can turn them inside out, I don't need no help<br/>
-Got hips like honey, so thick and so sweet<br/>
-It ain't no curves like hers on them downtown streets<br/>
-Body like a back road, drivin' with my eyes closed<br/>
-I know every curve like the back of my hand<br/>
-Doin' 15 in a 30, I ain't in no hurry<br/>
-I'mma take it slow just as fast as I can
+> **Lyrics from Genius:**<br/>
+> Got a girl from the south side, got braids in her hair<br/>
+> First time I seen her walk by, man I 'bout fell off my chair<br/>
+> Had to get her number, it took me like six weeks<br/>
+> Now me and her go way back like Cadillac seats<br/>
+> Body like a back road, drivin' with my eyes closed<br/>
+> I know every curve like the back of my hand<br/>
+> Doin' 15 in a 30, I ain't in no hurry<br/>
+> I'mma take it slow just as fast as I can<br/>
+> The way she fit in them blue jeans, she don't need no belt<br/>
+> But I can turn them inside out, I don't need no help<br/>
+> Got hips like honey, so thick and so sweet<br/>
+> It ain't no curves like hers on them downtown streets<br/>
+> Body like a back road, drivin' with my eyes closed<br/>
+> I know every curve like the back of my hand<br/>
+> Doin' 15 in a 30, I ain't in no hurry<br/>
+> I'mma take it slow just as fast as I can
 
 **Lyrics using Cleansio v0.5.0:**<br/>
-03/34:got a girl from the South Side got braids in her hair<br/>
-04/34:Alabama Shakes<br/>
-05/34:had to get her number and it's me like 6 weeks<br/>
-06/34:don't ever go away<br/>
-07/34:body like a back road<br/>
-08/34:black bag<br/>
-09/34:15 is<br/>
-10/34:thank you so much. Just as fast as I can<br/>
-11/34:show me<br/>
-13/34:so thick and so sweet<br/>
-15/34:yoga challenge<br/>
-16/34:15 in<br/>
-17/34:I have no hair<br/>
-21/34:Breeze and the birds<br/>
-22/34:Melissa on the highway<br/>
-23/34:that is sad that we get there when we get there<br/>
-24/34:every inch of my body<br/>
-26/34:15<br/>
-29/34:Spelling City<br/>
+> 03/34:got a girl from the South Side got braids in her hair<br/>
+> 04/34:Alabama Shakes<br/>
+> 05/34:had to get her number and it's me like 6 weeks<br/>
+> 06/34:don't ever go away<br/>
+> 07/34:body like a back road<br/>
+> 08/34:black bag<br/>
+> 09/34:15 is<br/>
+> 10/34:thank you so much. Just as fast as I can<br/>
+> 11/34:show me<br/>
+> 13/34:so thick and so sweet<br/>
+> 15/34:yoga challenge<br/>
+> 16/34:15 in<br/>
+> 17/34:I have no hair<br/>
+> 21/34:Breeze and the birds<br/>
+> 22/34:Melissa on the highway<br/>
+> 23/34:that is sad that we get there when we get there<br/>
+> 24/34:every inch of my body<br/>
+> 26/34:15<br/>
+> 29/34:Spelling City<br/>
 
 
 ### Hey - The Lumineers
 **Lyrics from Genius:**<br/>
-Ho<br/> 
-Hey<br/>
-Ho<br/>
-Hey
-I been trying to do it right<br/>
-(Hey) I been living a lonely life<br/>
-(Ho) I been sleepin' here instead<br/>
-(Hey) I been sleepin' in my bed<br/>
-(Ho) I been sleepin' in my bed (hey ho)<br/>
-so show me family<br/>
-(Hey) all the blood that I will bleed<br/>
-(Ho) I don't know where I belong<br/>
-(Hey) I don't know where I went wrong<br/>
-(Ho) but I can write a song (hey)<br/>
-I belong with you, you belong with me, you're my sweetheart<br/>
-I belong with you, you belong with me, you're my sweet' (ho)<br/>
+> Ho<br/> 
+> Hey<br/>
+> Ho<br/>
+> Hey
+> I been trying to do it right<br/>
+> (Hey) I been living a lonely life<br/>
+> (Ho) I been sleepin' here instead<br/>
+> (Hey) I been sleepin' in my bed<br/>
+> (Ho) I been sleepin' in my bed (hey ho)<br/>
+> so show me family<br/>
+> (Hey) all the blood that I will bleed<br/>
+> (Ho) I don't know where I belong<br/>
+> (Hey) I don't know where I went wrong<br/>
+> (Ho) but I can write a song (hey)<br/>
+> I belong with you, you belong with me, you're my sweetheart<br/>
+> I belong with you, you belong with me, you're my sweet' (ho)<br/>
 
 **Lyrics using Cleansio v0.5.0:**<br/>
-04/33:I've been trying to do it right<br/>
-06/33:my bad<br/>
-08/33:so show me family<br/>
-13/33:Yuba College<br/>
-16/33:I don't think you're right for him<br/>
-20/33:the next<br/>
-25/33:the song<br/>
+> 04/33:I've been trying to do it right<br/>
+> 06/33:my bad<br/>
+> 08/33:so show me family<br/>
+> 13/33:Yuba College<br/>
+> 16/33:I don't think you're right for him<br/>
+> 20/33:the next<br/>
+> 25/33:the song<br/>
 
 
 **Lyrics from Genius:**<br/>
-Lord I don't know what I'll do<br/>
-All I do is sit and sigh, oh Lord<br/>
-The last long<br/>
-I I, Oh Lord the last long<br/>
-I I, Oh Lord the last long<br/>
-I I, Oh Lord the last long<br/>
-And I thought I would cry<br/>
-I I, Oh Lord the last long<br/>
-I I, Oh Lord the last long<br/>
-I I, Oh Lord the last long<br/>
-And I thought I would cry<br/>
-She'll do me, she'll do you<br/>
-She's got that kind of loving<br/>
-Lord I love to hear her when she, daddy<br/>
+> Lord I don't know what I'll do<br/>
+> All I do is sit and sigh, oh Lord<br/>
+> The last long<br/>
+> I I, Oh Lord the last long<br/>
+> I I, Oh Lord the last long<br/>
+> I I, Oh Lord the last long<br/>
+> And I thought I would cry<br/>
+> I I, Oh Lord the last long<br/>
+> I I, Oh Lord the last long<br/>
+> I I, Oh Lord the last long<br/>
+> And I thought I would cry<br/>
+> She'll do me, she'll do you<br/>
+> She's got that kind of loving<br/>
+> Lord I love to hear her when she, daddy<br/>
 
 
 **Lyrics using Cleansio v0.5.0:**<br/>
-03/34:my baby said goodbye<br/>
-10/34:I hate this hang it all.<br/>
-11/34:a Bronco<br/>
-14/34:William<br/>
-15/34:a beautiful gown<br/>
-17/34:Joaquin<br/>
-18/34:I tried and I tried to keep her satisfied<br/>
-19/34:bae doona<br/>
-21/34:I gotta pee<br/>
-22/34:goodbye<br/>
-23/34:all I do<br/>
-24/34:At Last by<br/>
-26/34:dude. That time<br/>
-28/34:I hate<br/>
-29/34:I love my heart<br/>
-30/34:I don't know how
+> 03/34:my baby said goodbye<br/>
+> 10/34:I hate this hang it all.<br/>
+> 11/34:a Bronco<br/>
+> 14/34:William<br/>
+> 15/34:a beautiful gown<br/>
+> 17/34:Joaquin<br/>
+> 18/34:I tried and I tried to keep her satisfied<br/>
+> 19/34:bae doona<br/>
+> 21/34:I gotta pee<br/>
+> 22/34:goodbye<br/>
+> 23/34:all I do<br/>
+> 24/34:At Last by<br/>
+> 26/34:dude. That time<br/>
+> 28/34:I hate<br/>
+> 29/34:I love my heart<br/>
+> 30/34:I don't know how
 
 
 
