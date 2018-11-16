@@ -213,34 +213,8 @@ Songs used:
 > 20/56:pocket pocket pocket pocket pocket pocket pocket \
 > 21/56:pocket pocket pocket pocket pocket pocket pocket \
 > 22/56:hey I got to stay in my zone say that we've been \
-> 23/56:0 Yuan y'all first night she going to let me fuck as we grow \ 
-> 24/56:I hit a Gable back to the city she home \ 
-> 25/56:that's so I can be beefing with no whack Niger got no bad bumper you live \ 
-> 26/56:Santa mansion and now you're feeling like the trap on his boo boo \ 
-> 27/56:App Store \ 
-> 28/56:name ringing like a mega tribe phone used to be with \ 
-> 29/56:Christian said so that's on Tommy Campos we live like Sopranos \ 
-> 30/56:pocket pocket pocket \ 
-> 32/56:let's go \ 
-> 33/56:I got pocket pocket pocket pocket pocket pocket pocket pocket \ 
-> 34/56:but that talk walk it like I talk it dude \ 
-> 35/56:biggest bucket \ 
-> 37/56:chicken teriyaki \ 
-> 38/56:all I can talk \ 
-> 39/56:look up and chat with the phone \ 
-> 40/56:temperatures around the globe \ 
-> 41/56:looking for \ 
-> 42/56:bucket bucket bucket bucket bucket \ 
-> 43/56:Tucker's go \ 
-> 44/56:pocket pocket pocket pocket pocket pocket pocket pocket \ 
-> 45/56:pocket pocket pocket pocket pocket pocket \ 
-> 46/56:walk it like I talk it \ 
-> 47/56:you know why don't we know he don't \ 
-> 48/56:capicola stupid \ 
-> 49/56:Let It Go by me about it I got a car \ 
-> 54/56:pocket pocket pocket pocket pocket pocket pocket pocket pocket pocket \ 
-> 55/56:pocket rocket pocket \ 
-> 56/56:walk it like I talk it
+> 23/56:0 Yuan y'all first night she going to let me fuck as we grow
+
 
 ***
 
