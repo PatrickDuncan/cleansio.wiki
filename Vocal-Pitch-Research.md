@@ -36,7 +36,7 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 | Starboy | The Weeknd | Male, contralto? | 140 (31.25%) | 172 (38.3928571429%) | 59 (13.1696428571%) | 59 (13.1696428571%) | 59 (13.1696428571%) | 448
 
 # Discussion
-Shifting the song up 1 semitone reduced the number of differences in the first 2 cases, but shifting it down 1 semitone worked better in the case of the mostly-vocal "Royals".
+Shifting the song up 1 semitone reduced the number of differences in the first 2 cases and the last case, but shifting it down 1 semitone worked better in the case of the mostly-vocal "Royals".
 
 # Future Work
 More tests must be done to determine whether the shifting the entire song 1 semitone up consistently reduces the number of differences, and how shifting the song up or down by more than 2 semitones will affect the number of differences.
