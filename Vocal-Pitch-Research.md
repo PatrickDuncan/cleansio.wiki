@@ -11,6 +11,7 @@ To determine how vocal pitch affects the recognition of lyrics, without anything
 * The song "Please Release Me", by Englebert Humperdinck
 * The song "Ruby Tuesday", by Melanie
 * The song "Royals", by Lorde
+* The song "Starboy", by The Weeknd
 
 # Methods
 1. Fetch the correct lyrics of the song.
