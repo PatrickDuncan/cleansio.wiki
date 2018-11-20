@@ -1,5 +1,3 @@
-# Slice Length Research
-
 ## Conclusion
 Slice lengths around 4s and 5s seem to work the best. However, this might not always be the case. Perhaps creating slices that start at the beginning of a new sentence in the song and the end when the sentence is finished will produce better results
 
