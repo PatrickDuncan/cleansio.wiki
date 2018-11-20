@@ -1,5 +1,3 @@
-# Beats Per Minute (BPM) Assessment
-
 ## Conclusion
 Changes in BPM do not contribute to any significant difference  in lyrical accuracy.
 Almost all trendlines shown in the graphs below are flat. In most graphs, accuracy peak at the original BPM.
