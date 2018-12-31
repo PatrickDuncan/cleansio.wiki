@@ -1,6 +1,6 @@
 # Introduction
 
-Several tests were conducted and Cleansio's internet usage was measured. Particularly, the download and upload speed was observed and recorded to determine how demanding Cleansio is on the internet bandwidth. 
+Several tests were conducted and Cleansio's internet usage was measured. Particularly, the download and upload bandwidth was observed and recorded to determine how demanding Cleansio is on the overall internet bandwidth. 
 
 
 # Normal Network traffic without Cleansio running
