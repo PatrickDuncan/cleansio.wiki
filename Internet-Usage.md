@@ -15,4 +15,4 @@ Several tests were conducted and Cleansio's internet usage was measured. Particu
 
 
 # Observation
-Internet usage was low at the beginning but as more of the song was converted to text the internet usage increased.
+Internet usage was low at the beginning but as more of the song was converted to text the internet usage increased. Also, the quality on the internet affects the accuracy of Cleansio. Using a 2Mbps connection gave a worse lyric accuracy than a 15Mbps connection. 
