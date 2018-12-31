@@ -12,3 +12,7 @@ Several tests were conducted and Cleansio's internet usage was measured. Particu
 <img width="872" alt="screen shot 2018-12-31 at 1 02 06 pm" src="https://user-images.githubusercontent.com/15528033/50564713-c9002580-0cfd-11e9-8ca0-8a711d5bf386.png">
 
 <img width="919" alt="screen shot 2018-12-31 at 1 05 54 pm" src="https://user-images.githubusercontent.com/15528033/50564715-c9002580-0cfd-11e9-8e3f-794af2b4d9a4.png">
+
+
+# Observation
+Internet usage was low at the beginning but as more of the song was converted to text the internet usage increased.
