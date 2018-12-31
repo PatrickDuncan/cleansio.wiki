@@ -5,4 +5,4 @@ Cleans up temporary files - both slice files and the main temporary file - upon 
 The `cleanup()` function in cleansio/cleansio.py.
 
 # How it works
-The `cleanup()` function itself just tries to delete files. What I added was a loop in `main()` which adds the cleanup function as a handler for a variety of signals (such as Ctrl+C), and for program exit.
+The `cleanup()` function first removes the converted WAV file, which is stored in an environment variable. It then goes through our list of slice files and removes each one.
