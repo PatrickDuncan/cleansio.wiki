@@ -7,6 +7,7 @@
   * [Genre](https://github.com/PatrickDuncan/cleansio/wiki/Genre-Research)
   * [BPM](https://github.com/PatrickDuncan/cleansio/wiki/Beats-Per-Minute-(BPM)-Research)
   * [Slice Length](https://github.com/PatrickDuncan/cleansio/wiki/Slice-Length-Research)
+  * [Internet Usage](https://github.com/PatrickDuncan/cleansio.wiki.git)
 
 * Misc.
   * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
