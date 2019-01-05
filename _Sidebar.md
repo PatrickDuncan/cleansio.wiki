@@ -1,13 +1,14 @@
 [Cleansio](https://github.com/patrickduncan/cleansio/wiki)
 
-* [Research](https://github.com/PatrickDuncan/cleansio/wiki/Research)
+* [Accuracy Research](https://github.com/PatrickDuncan/cleansio/wiki/Research)
   * [Dynamics](https://github.com/PatrickDuncan/cleansio/wiki/Dynamics-Research)
   * [Instrumental](https://github.com/PatrickDuncan/cleansio/wiki/Instrumental-Research)
   * [Vocal Pitch](https://github.com/PatrickDuncan/cleansio/wiki/Vocal-Pitch-Research)
   * [Genre](https://github.com/PatrickDuncan/cleansio/wiki/Genre-Research)
   * [BPM](https://github.com/PatrickDuncan/cleansio/wiki/Beats-Per-Minute-(BPM)-Research)
   * [Slice Length](https://github.com/PatrickDuncan/cleansio/wiki/Slice-Length-Research)
-  * [Internet Usage](https://github.com/PatrickDuncan/cleansio/wiki/Internet-Usage)
+
+* [Internet Usage](https://github.com/PatrickDuncan/cleansio/wiki/Internet-Usage)
 
 * Misc.
   * [Cleanup functionality](https://github.com/PatrickDuncan/cleansio/wiki/Cleanup-functionality)
