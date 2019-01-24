@@ -22,7 +22,7 @@ Bandwidth: 0.1 MB <br/>
 
 Download: 1.9 MB <br/>
 Upload: 27.1 MB <br/>
-bandwidth: 29 MB <br/>
+Bandwidth: 29 MB <br/>
 
 ***
 
@@ -31,7 +31,7 @@ bandwidth: 29 MB <br/>
 
 Download: 1.6 MB <br/>
 Upload: 26.8 MB <br/>
-bandwidth: 28.4 MB <br/>
+Bandwidth: 28.4 MB <br/>
 
 
 ***
@@ -41,12 +41,12 @@ bandwidth: 28.4 MB <br/>
 
 Download: 1.5 MB <br/>
 Upload: 26.7 MB <br/>
-bandwidth: 28.1 MB <br/>
+Bandwidth: 28.1 MB <br/>
 
 
-## Internet usage during normal browsing (Cleansio not being ran):
+## Internet usage during normal Google searching (Cleansio not being ran):
 <img width="1280" alt="browsing usage" src="https://user-images.githubusercontent.com/15528033/51704051-05b1fa80-1fe6-11e9-8e01-1751223cba69.png">
 
 Download: 31.7 MB <br/>
 Upload: 35.3 MB <br/>
-bandwidth: 66.9 MB <br/>
+Bandwidth: 66.9 MB <br/>
