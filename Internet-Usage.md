@@ -44,6 +44,13 @@ Upload: 26.7 MB <br/>
 Bandwidth: 28.1 MB <br/>
 
 
+## Cleansio average internet usage:
+
+Download: 1.67 MB <br/>
+Upload: 26.9 MB <br/>
+Bandwidth: 28.5 MB <br/>
+
+
 ## Internet usage during normal Google searching (Cleansio not being ran):
 <img width="1280" alt="browsing usage" src="https://user-images.githubusercontent.com/15528033/51704051-05b1fa80-1fe6-11e9-8e01-1751223cba69.png">
 
