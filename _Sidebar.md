@@ -1,5 +1,7 @@
 [Cleansio](https://github.com/patrickduncan/cleansio/wiki)
 
+* [Real Time Installation](https://github.com/PatrickDuncan/cleansio/wiki/Real-Time-Installation)
+
 * [Accuracy Research](https://github.com/PatrickDuncan/cleansio/wiki/Research)
   * [Dynamics](https://github.com/PatrickDuncan/cleansio/wiki/Dynamics-Research)
   * [Instrumental](https://github.com/PatrickDuncan/cleansio/wiki/Instrumental-Research)
